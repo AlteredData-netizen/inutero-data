@@ -214,7 +214,56 @@ async function migrants() {
       record: Math.max(...world.map((r) => r.v))
     },
     points: [...world.map((r) => ({ year: r.year, value: r.v })), ...countries.map((c) => ({ year: last.year, ...c }))],
-    dose: [{ source: "migrants", organ: "blood", year: last.year, total: last.v, perDay, unit: "people dead or missing during migration" }]
+    dose: [{ source: "migrants", organ: "blood", flow: "corruption", year: last.year, total: last.v, perDay, unit: "people dead or missing during migration" }]
+  };
+}
+
+// --- FONTE (DOSE annuale): ampolla — leggi e parita economica delle donne ---
+// World Bank, Women, Business and the Law index (CC BY 4.0), ripubblicato da Our World in Data (CC BY 4.0)
+// scelta A: agisce sul vetro dell'ampolla, non sul feto
+// grazia = paesi che hanno alzato il punteggio (riforme); corruzione = paesi che lo hanno abbassato
+// gli anni possono saltare (OWID unisce le edizioni 2024 e 2026): si confronta con l'ultimo anno disponibile prima
+async function wbl() {
+  const txt = await getText("https://ourworldindata.org/grapher/women-business-and-the-law-index.csv?v=1&csvType=full&useColumnShortNames=true");
+  const rows = txt.split("\n").map((l) => l.replace(/\r$/, "")).filter(Boolean).slice(1).map(csvLine)
+    .map(([entity, code, year, v]) => ({ entity, code, year: Number(year), v: Number(v) }))
+    .filter((r) => Number.isFinite(r.year) && Number.isFinite(r.v));
+  const world = rows.filter((r) => r.code === "OWID_WRL").sort((a, b) => a.year - b.year);
+  if (!world.length) throw new Error("nessuna media mondiale");
+  const last = world[world.length - 1], before = world[world.length - 2];
+  const byCountry = {};
+  rows.filter((r) => /^[A-Z]{3}$/.test(r.code)).forEach((r) => { (byCountry[r.code] = byCountry[r.code] || []).push(r); });
+  const changes = [];
+  let full = 0, below50 = 0, n = 0;
+  for (const list of Object.values(byCountry)) {
+    list.sort((a, b) => a.year - b.year);
+    const now = list[list.length - 1];
+    if (now.year !== last.year) continue;
+    n++;
+    if (now.v >= 100) full++;
+    if (now.v < 50) below50++;
+    const prev = list[list.length - 2];
+    if (prev && Math.abs(now.v - prev.v) > 0.001)
+      changes.push({ place: now.entity, code: now.code, year: now.year, value: r1(now.v), prevYear: prev.year, prev: r1(prev.v), delta: r1(now.v - prev.v) });
+  }
+  const reforms = changes.filter((c) => c.delta > 0).sort((a, b) => b.delta - a.delta);
+  const setbacks = changes.filter((c) => c.delta < 0).sort((a, b) => a.delta - b.delta);
+  const days = (last.year % 4 === 0 && last.year % 100 !== 0) || last.year % 400 === 0 ? 366 : 365;
+  const per = (x) => Math.round((x / days) * 10000) / 10000;
+  return {
+    metrics: {
+      year: last.year, worldMean: r1(last.v),
+      prevYear: before ? before.year : null, prevWorldMean: before ? r1(before.v) : null,
+      gapToEquality: r1(100 - last.v),
+      countries: n, fullEquality: full, below50,
+      reforms: reforms.length, setbacks: setbacks.length
+    },
+    points: [...world.map((r) => ({ year: r.year, value: r1(r.v) })), ...reforms.map((c) => ({ type: "reform", ...c })), ...setbacks.map((c) => ({ type: "setback", ...c }))],
+    dose: [
+      { source: "wbl", organ: "glass", flow: "grace", year: last.year, total: reforms.length, perDay: per(reforms.length), unit: "countries that reformed laws on women's economic rights" },
+      { source: "wbl", organ: "glass", flow: "corruption", year: last.year, total: setbacks.length, perDay: per(setbacks.length), unit: "countries whose laws on women's economic rights got worse" },
+      { source: "wbl", organ: "glass", flow: "corruption", year: last.year, total: r1(100 - last.v), perDay: null, unit: "points missing to legal equality (world mean, steady fog)" }
+    ]
   };
 }
 
@@ -278,7 +327,7 @@ async function network() {
       attackErrors
     },
     points: [...outages.map((o) => ({ type: "outage", ...o })), ...attacks.map((a) => ({ type: "attack", ...a }))],
-    events: fresh.map((o) => ({ source: "network", eventId: o.id, date: o.to || o.from, place: o.places.join(", ") || o.scope || "", value: o.cause, unit: "internet outage" + (o.kind ? " — " + o.kind : "") + (o.to ? "" : " — ongoing") }))
+    events: fresh.map((o) => ({ source: "network", eventId: o.id, date: o.to || o.from, place: o.places.join(", ") || o.networks.join(", ") || o.scope || "", value: o.cause, unit: "internet outage" + (o.kind ? " — " + o.kind : "") + (o.to ? "" : " — ongoing") }))
   };
 }
 
@@ -288,6 +337,7 @@ const SOURCES = {
   co2: { fn: co2, license: "CC0 1.0", credit: "Atmospheric CO2 at Mauna Loa Observatory (Maunakea Dec 2022 - Jul 2023), NOAA Global Monitoring Laboratory (Lan, Tans & Thoning) and Scripps Institution of Oceanography (Keeling)", url: "https://gml.noaa.gov/ccgg/trends/" },
   disasters: { fn: disasters, license: "CC BY 4.0", credit: "Global Disaster Alert and Coordination System, GDACS (European Union / UN OCHA)", url: "https://www.gdacs.org/" },
   migrants: { fn: migrants, license: "CC BY 4.0", credit: "IOM's Missing Migrants Project (SDG 10.7.3), processed by Our World in Data; daily ration computed by IN/UTERO", url: "https://missingmigrants.iom.int/" },
+  wbl: { fn: wbl, license: "CC BY 4.0", credit: "World Bank, Women, Business and the Law (SG.LAW.INDX), processed by Our World in Data; reforms, setbacks and daily ration computed by IN/UTERO", url: "https://wbl.worldbank.org/" },
   network: { fn: network, license: "CC BY-NC 4.0", credit: "Cloudflare Radar (internet outages and DDoS attack data)", url: "https://radar.cloudflare.com/" }
 };
 
