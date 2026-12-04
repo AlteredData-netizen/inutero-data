@@ -1,180 +1,175 @@
 {
-  "generated": "2026-12-03T02:05:50.207Z",
+  "generated": "2026-12-04T04:10:10.679Z",
   "gestation": {
     "day0": "2026-12-26",
     "day": null,
     "cycle": 0,
-    "daysToStart": 23
+    "daysToStart": 22
   },
   "sources": {
     "heat": {
-      "ok": false,
-      "stale": true,
-      "lastOk": "2026-12-02T14:55:07.626Z",
+      "ok": true,
+      "stale": false,
+      "lastOk": "2026-12-04T04:10:10.679Z",
       "license": "CC BY 4.0",
       "credit": "Weather data by Open-Meteo.com (ERA5 baseline 1991-2020; anomalies computed by IN/UTERO)",
       "url": "https://open-meteo.com/",
       "metrics": {
-        "meanAnomaly": 2.2,
-        "hotShare": 0.27,
-        "maxTmax": 32.5
+        "meanAnomaly": 1.2,
+        "hotShare": 0.14,
+        "maxTmax": 36.8
       },
       "points": [
         {
           "name": "Delhi",
-          "date": "2026-12-01",
-          "tmax": 22.8,
-          "anomaly": -1.9
+          "date": "2026-12-03",
+          "tmax": 22.7,
+          "anomaly": -1.8
         },
         {
           "name": "Karachi",
-          "date": "2026-12-01",
-          "tmax": 30,
-          "anomaly": 1.8
+          "date": "2026-12-03",
+          "tmax": 28.9,
+          "anomaly": 0.9
         },
         {
           "name": "Dhaka",
-          "date": "2026-12-01",
-          "tmax": 27.9,
-          "anomaly": 1
+          "date": "2026-12-03",
+          "tmax": 27.4,
+          "anomaly": 0.7
         },
         {
           "name": "Riyadh",
-          "date": "2026-12-01",
-          "tmax": 28.4,
-          "anomaly": 5.7
+          "date": "2026-12-03",
+          "tmax": 24.8,
+          "anomaly": 2.3
         },
         {
           "name": "Tehran",
-          "date": "2026-12-01",
-          "tmax": 13.9,
-          "anomaly": 4.2
+          "date": "2026-12-03",
+          "tmax": 8.6,
+          "anomaly": -0.8
         },
         {
           "name": "Cairo",
-          "date": "2026-12-01",
-          "tmax": 22.2,
-          "anomaly": -0.6
+          "date": "2026-12-03",
+          "tmax": 20.5,
+          "anomaly": -2
         },
         {
           "name": "Lagos",
-          "date": "2026-12-01",
-          "tmax": 30.3,
-          "anomaly": 0.4
+          "date": "2026-12-03",
+          "tmax": 30.2,
+          "anomaly": 0.2
         },
         {
           "name": "Kinshasa",
-          "date": "2026-12-01",
-          "tmax": 30.5,
-          "anomaly": 1.5
+          "date": "2026-12-03",
+          "tmax": 30.8,
+          "anomaly": 1.9
         },
         {
           "name": "Johannesburg",
-          "date": "2026-12-01",
-          "tmax": 30.1,
-          "anomaly": 6
+          "date": "2026-12-03",
+          "tmax": 26.6,
+          "anomaly": 2.5
         },
         {
           "name": "Madrid",
-          "date": "2026-12-01",
-          "tmax": 11.3,
-          "anomaly": 0.4
+          "date": "2026-12-03",
+          "tmax": 9.5,
+          "anomaly": -1.2
         },
         {
           "name": "Rome",
-          "date": "2026-12-01",
-          "tmax": 12.5,
-          "anomaly": -1.4
+          "date": "2026-12-03",
+          "tmax": 12.1,
+          "anomaly": -1.6
         },
         {
           "name": "Moscow",
-          "date": "2026-12-01",
-          "tmax": -4.6,
-          "anomaly": -2.5
+          "date": "2026-12-03",
+          "tmax": -4.1,
+          "anomaly": -1.9
         },
         {
           "name": "Beijing",
-          "date": "2026-12-01",
-          "tmax": 8.7,
-          "anomaly": 3.5
+          "date": "2026-12-03",
+          "tmax": 7,
+          "anomaly": 2.2
         },
         {
           "name": "Tokyo",
-          "date": "2026-12-01",
-          "tmax": 18.6,
-          "anomaly": 5.8
+          "date": "2026-12-03",
+          "tmax": 18.9,
+          "anomaly": 6.4
         },
         {
           "name": "Manila",
-          "date": "2026-12-01",
-          "tmax": 29.4,
-          "anomaly": 0.5
+          "date": "2026-12-03",
+          "tmax": 29.2,
+          "anomaly": 0.4
         },
         {
           "name": "Jakarta",
-          "date": "2026-12-01",
-          "tmax": 32.5,
-          "anomaly": 2.9
+          "date": "2026-12-03",
+          "tmax": 33.4,
+          "anomaly": 3.9
         },
         {
           "name": "Sydney",
-          "date": "2026-12-02",
-          "tmax": 30,
-          "anomaly": 6.1
+          "date": "2026-12-03",
+          "tmax": 36.8,
+          "anomaly": 12.8
         },
         {
           "name": "Phoenix",
-          "date": "2026-12-01",
-          "tmax": 26.9,
-          "anomaly": 7
+          "date": "2026-12-02",
+          "tmax": 17.6,
+          "anomaly": -2.1
         },
         {
           "name": "New York",
-          "date": "2026-12-01",
-          "tmax": 9.9,
-          "anomaly": 1.1
+          "date": "2026-12-02",
+          "tmax": 10,
+          "anomaly": 1.5
         },
         {
           "name": "Mexico City",
-          "date": "2026-12-01",
-          "tmax": 20.5,
-          "anomaly": -0.1
+          "date": "2026-12-02",
+          "tmax": 20.7,
+          "anomaly": 0.1
         },
         {
           "name": "Lima",
-          "date": "2026-12-01",
-          "tmax": 28.5,
-          "anomaly": 6.6
+          "date": "2026-12-02",
+          "tmax": 27.3,
+          "anomaly": 5.3
         },
         {
           "name": "Sao Paulo",
-          "date": "2026-12-01",
-          "tmax": 26.9,
-          "anomaly": 1.4
+          "date": "2026-12-03",
+          "tmax": 21.7,
+          "anomaly": -3.8
         }
-      ],
-      "error": "fetch failed"
+      ]
     },
     "co2": {
       "ok": true,
       "stale": false,
-      "lastOk": "2026-12-03T02:05:50.207Z",
+      "lastOk": "2026-12-04T04:10:10.679Z",
       "license": "CC0 1.0",
       "credit": "Atmospheric CO2 at Mauna Loa Observatory (Maunakea Dec 2022 - Jul 2023), NOAA Global Monitoring Laboratory (Lan, Tans & Thoning) and Scripps Institution of Oceanography (Keeling)",
       "url": "https://gml.noaa.gov/ccgg/trends/",
       "metrics": {
-        "ppm": 431,
-        "date": "2026-12-01",
-        "yoyDelta": 3.76,
-        "mean30": 429.2,
+        "ppm": 430.8,
+        "date": "2026-12-02",
+        "yoyDelta": 3.59,
+        "mean30": 429.3,
         "abovePreindustrial": 0.54,
         "record": 434
       },
       "points": [
-        {
-          "date": "2026-11-02",
-          "ppm": 428.26
-        },
         {
           "date": "2026-11-03",
           "ppm": 428.84
@@ -270,30 +265,287 @@
         {
           "date": "2026-12-01",
           "ppm": 430.98
+        },
+        {
+          "date": "2026-12-02",
+          "ppm": 430.81
         }
       ]
     },
     "disasters": {
       "ok": true,
       "stale": false,
-      "lastOk": "2026-12-03T02:05:50.207Z",
+      "lastOk": "2026-12-04T04:10:10.679Z",
       "license": "CC BY 4.0",
       "credit": "Global Disaster Alert and Coordination System, GDACS (European Union / UN OCHA)",
       "url": "https://www.gdacs.org/",
       "metrics": {
-        "total": 128,
-        "green": 128,
+        "total": 123,
+        "green": 123,
         "orange": 0,
         "red": 0,
         "byType": {
-          "earthquake": 35,
-          "flood": 6,
-          "wildfire": 87
+          "earthquake": 39,
+          "cyclone": 1,
+          "flood": 3,
+          "wildfire": 80
         },
         "capped": [],
-        "alertScore": 128
+        "alertScore": 123
       },
       "points": [
+        {
+          "id": "EQ-1580918",
+          "type": "earthquake",
+          "alert": "green",
+          "score": 1,
+          "place": "Samoa Islands Region",
+          "lat": -15.4,
+          "lon": -172.8,
+          "from": "2026-12-04",
+          "to": "2026-12-04",
+          "severity": "Magnitude 4.8M, Depth:10km"
+        },
+        {
+          "id": "EQ-1580919",
+          "type": "earthquake",
+          "alert": "green",
+          "score": 1,
+          "place": "United States",
+          "lat": 52.8,
+          "lon": -166.6,
+          "from": "2026-12-04",
+          "to": "2026-12-04",
+          "severity": "Magnitude 5.4M, Depth:17.493km"
+        },
+        {
+          "id": "WF-1034213",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -18.8,
+          "lon": 145.7,
+          "from": "2026-12-03",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 9509 ha"
+        },
+        {
+          "id": "TC-1001354",
+          "type": "cyclone",
+          "alert": "green",
+          "score": 1,
+          "place": "Solomon Islands",
+          "lat": -10.7,
+          "lon": 174,
+          "from": "2026-12-03",
+          "to": "2026-12-04",
+          "severity": "Tropical Storm (maximum wind speed of 83 km/h)"
+        },
+        {
+          "id": "EQ-1580687",
+          "type": "earthquake",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -20.6,
+          "lon": 149.3,
+          "from": "2026-12-03",
+          "to": "2026-12-03",
+          "severity": "Magnitude 4.9M, Depth:10km"
+        },
+        {
+          "id": "EQ-1580692",
+          "type": "earthquake",
+          "alert": "green",
+          "score": 1,
+          "place": "Southeast Of Easter Island",
+          "lat": -35.7,
+          "lon": -102.7,
+          "from": "2026-12-03",
+          "to": "2026-12-03",
+          "severity": "Magnitude 5.6M, Depth:10km"
+        },
+        {
+          "id": "EQ-1580719",
+          "type": "earthquake",
+          "alert": "green",
+          "score": 1,
+          "place": "Mariana Islands Region",
+          "lat": 21.4,
+          "lon": 145.3,
+          "from": "2026-12-03",
+          "to": "2026-12-03",
+          "severity": "Magnitude 4.9M, Depth:63.345km"
+        },
+        {
+          "id": "EQ-1580721",
+          "type": "earthquake",
+          "alert": "green",
+          "score": 1,
+          "place": "Mexico",
+          "lat": 14.2,
+          "lon": -93.7,
+          "from": "2026-12-03",
+          "to": "2026-12-03",
+          "severity": "Magnitude 4.8M, Depth:10km"
+        },
+        {
+          "id": "EQ-1580729",
+          "type": "earthquake",
+          "alert": "green",
+          "score": 1,
+          "place": "Rat Islands, Aleutian Islands",
+          "lat": 51.2,
+          "lon": 179.8,
+          "from": "2026-12-03",
+          "to": "2026-12-03",
+          "severity": "Magnitude 5.7M, Depth:17.966km"
+        },
+        {
+          "id": "EQ-1580731",
+          "type": "earthquake",
+          "alert": "green",
+          "score": 1,
+          "place": "Indonesia",
+          "lat": -8.3,
+          "lon": 121.4,
+          "from": "2026-12-03",
+          "to": "2026-12-03",
+          "severity": "Magnitude 5.3M, Depth:10km"
+        },
+        {
+          "id": "EQ-1580733",
+          "type": "earthquake",
+          "alert": "green",
+          "score": 1,
+          "place": "Turkey",
+          "lat": 40.9,
+          "lon": 34.3,
+          "from": "2026-12-03",
+          "to": "2026-12-03",
+          "severity": "Magnitude 5.4M, Depth:10km"
+        },
+        {
+          "id": "EQ-1580763",
+          "type": "earthquake",
+          "alert": "green",
+          "score": 1,
+          "place": "Northern Mid-Atlantic Ridge",
+          "lat": 45.7,
+          "lon": -27.8,
+          "from": "2026-12-03",
+          "to": "2026-12-03",
+          "severity": "Magnitude 4.7M, Depth:10km"
+        },
+        {
+          "id": "EQ-1580774",
+          "type": "earthquake",
+          "alert": "green",
+          "score": 1,
+          "place": "Tonga Islands Region",
+          "lat": -17.2,
+          "lon": -171.1,
+          "from": "2026-12-03",
+          "to": "2026-12-03",
+          "severity": "Magnitude 4.9M, Depth:10km"
+        },
+        {
+          "id": "EQ-1580808",
+          "type": "earthquake",
+          "alert": "green",
+          "score": 1,
+          "place": "Panama",
+          "lat": 7.4,
+          "lon": -80.5,
+          "from": "2026-12-03",
+          "to": "2026-12-03",
+          "severity": "Magnitude 5M, Depth:10km"
+        },
+        {
+          "id": "EQ-1580824",
+          "type": "earthquake",
+          "alert": "green",
+          "score": 1,
+          "place": "Solomon Islands",
+          "lat": -8.4,
+          "lon": 159,
+          "from": "2026-12-03",
+          "to": "2026-12-03",
+          "severity": "Magnitude 4.7M, Depth:95.74km"
+        },
+        {
+          "id": "EQ-1580862",
+          "type": "earthquake",
+          "alert": "green",
+          "score": 1,
+          "place": "United States",
+          "lat": 51.7,
+          "lon": 176.8,
+          "from": "2026-12-03",
+          "to": "2026-12-03",
+          "severity": "Magnitude 4.9M, Depth:10km"
+        },
+        {
+          "id": "WF-1034210",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -17.5,
+          "lon": 126,
+          "from": "2026-12-02",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 5881 ha"
+        },
+        {
+          "id": "WF-1034214",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -18.6,
+          "lon": 145.7,
+          "from": "2026-12-02",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 5193 ha"
+        },
+        {
+          "id": "WF-1034218",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -20.4,
+          "lon": 134.8,
+          "from": "2026-12-02",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 6527 ha"
+        },
+        {
+          "id": "WF-1034225",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -16.4,
+          "lon": 144.5,
+          "from": "2026-12-02",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 5843 ha"
+        },
+        {
+          "id": "WF-1034226",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Nigeria",
+          "lat": 11.8,
+          "lon": 5,
+          "from": "2026-12-02",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 5494 ha"
+        },
         {
           "id": "EQ-1580475",
           "type": "earthquake",
@@ -595,16 +847,16 @@
           "severity": "Magnitude 4.5M, Depth:105.948km"
         },
         {
-          "id": "WF-1034205",
+          "id": "WF-1034197",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
-          "place": "Chad",
-          "lat": 10.5,
-          "lon": 17.9,
+          "place": "Australia",
+          "lat": -14.4,
+          "lon": 133.9,
           "from": "2026-12-01",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 5161 ha"
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 7487 ha"
         },
         {
           "id": "WF-1034198",
@@ -615,236 +867,20 @@
           "lat": -14.7,
           "lon": 133.6,
           "from": "2026-12-01",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 8233 ha"
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 8397 ha"
         },
         {
-          "id": "WF-1034197",
+          "id": "WF-1034205",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
-          "place": "Australia",
-          "lat": -14.4,
-          "lon": 133.9,
+          "place": "Chad",
+          "lat": 10.5,
+          "lon": 17.9,
           "from": "2026-12-01",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 7321 ha"
-        },
-        {
-          "id": "EQ-1580286",
-          "type": "earthquake",
-          "alert": "green",
-          "score": 1,
-          "place": "Chile",
-          "lat": -18.9,
-          "lon": -69.1,
-          "from": "2026-12-01",
-          "to": "2026-12-01",
-          "severity": "Magnitude 4.6M, Depth:128.8km"
-        },
-        {
-          "id": "EQ-1580349",
-          "type": "earthquake",
-          "alert": "green",
-          "score": 1,
-          "place": "Timor-Leste",
-          "lat": -8.8,
-          "lon": 125.2,
-          "from": "2026-12-01",
-          "to": "2026-12-01",
-          "severity": "Magnitude 4.8M, Depth:10km"
-        },
-        {
-          "id": "EQ-1580350",
-          "type": "earthquake",
-          "alert": "green",
-          "score": 1,
-          "place": "Argentina",
-          "lat": -31.3,
-          "lon": -68.8,
-          "from": "2026-12-01",
-          "to": "2026-12-01",
-          "severity": "Magnitude 4.5M, Depth:101.714km"
-        },
-        {
-          "id": "EQ-1580357",
-          "type": "earthquake",
-          "alert": "green",
-          "score": 1,
-          "place": "South Of Fiji Islands",
-          "lat": -23.5,
-          "lon": 179,
-          "from": "2026-12-01",
-          "to": "2026-12-01",
-          "severity": "Magnitude 5M, Depth:576.381km"
-        },
-        {
-          "id": "EQ-1580358",
-          "type": "earthquake",
-          "alert": "green",
-          "score": 1,
-          "place": "Iran",
-          "lat": 33.5,
-          "lon": 46.9,
-          "from": "2026-12-01",
-          "to": "2026-12-01",
-          "severity": "Magnitude 4.9M, Depth:10km"
-        },
-        {
-          "id": "EQ-1580365",
-          "type": "earthquake",
-          "alert": "green",
-          "score": 1,
-          "place": "Indonesia",
-          "lat": 0.2,
-          "lon": 121.5,
-          "from": "2026-12-01",
-          "to": "2026-12-01",
-          "severity": "Magnitude 4.8M, Depth:186.324km"
-        },
-        {
-          "id": "EQ-1580367",
-          "type": "earthquake",
-          "alert": "green",
-          "score": 1,
-          "place": "Russia",
-          "lat": 43.1,
-          "lon": 146.8,
-          "from": "2026-12-01",
-          "to": "2026-12-01",
-          "severity": "Magnitude 4.5M, Depth:46.902km"
-        },
-        {
-          "id": "EQ-1580386",
-          "type": "earthquake",
-          "alert": "green",
-          "score": 1,
-          "place": "Colombia",
-          "lat": 5.3,
-          "lon": -76.3,
-          "from": "2026-12-01",
-          "to": "2026-12-01",
-          "severity": "Magnitude 4.6M, Depth:111.631km"
-        },
-        {
-          "id": "EQ-1580385",
-          "type": "earthquake",
-          "alert": "green",
-          "score": 1,
-          "place": "United States",
-          "lat": 51.8,
-          "lon": 177.4,
-          "from": "2026-12-01",
-          "to": "2026-12-01",
-          "severity": "Magnitude 5.1M, Depth:1.7km"
-        },
-        {
-          "id": "EQ-1580405",
-          "type": "earthquake",
-          "alert": "green",
-          "score": 1,
-          "place": "United States",
-          "lat": 51.3,
-          "lon": -176.5,
-          "from": "2026-12-01",
-          "to": "2026-12-01",
-          "severity": "Magnitude 4.5M, Depth:18.8km"
-        },
-        {
-          "id": "WF-1034175",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "China",
-          "lat": 45,
-          "lon": 126.9,
-          "from": "2026-11-30",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 5185 ha"
-        },
-        {
-          "id": "WF-1034179",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Australia",
-          "lat": -16.8,
-          "lon": 124.5,
-          "from": "2026-11-30",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 6597 ha"
-        },
-        {
-          "id": "WF-1034178",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "China",
-          "lat": 44.6,
-          "lon": 126.7,
-          "from": "2026-11-30",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 5922 ha"
-        },
-        {
-          "id": "WF-1034177",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "China",
-          "lat": 44.6,
-          "lon": 126.1,
-          "from": "2026-11-30",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 5287 ha"
-        },
-        {
-          "id": "WF-1034206",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Nigeria",
-          "lat": 11.9,
-          "lon": 4.6,
-          "from": "2026-11-30",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 5092 ha"
-        },
-        {
-          "id": "WF-1034194",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Burkina Faso",
-          "lat": 13.6,
-          "lon": -1.7,
-          "from": "2026-11-30",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 6690 ha"
-        },
-        {
-          "id": "WF-1034193",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Australia",
-          "lat": -16.9,
-          "lon": 133.1,
-          "from": "2026-11-30",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 6844 ha"
-        },
-        {
-          "id": "WF-1034180",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Australia",
-          "lat": -17.3,
-          "lon": 122.4,
-          "from": "2026-11-30",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 7475 ha"
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 6339 ha"
         },
         {
           "id": "WF-1034167",
@@ -859,76 +895,64 @@
           "severity": "Green impact for forestfire in 11234 ha"
         },
         {
-          "id": "WF-1034160",
+          "id": "WF-1034180",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -17.3,
+          "lon": 122.4,
+          "from": "2026-11-30",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 8701 ha"
+        },
+        {
+          "id": "WF-1034193",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
           "place": "Australia",
           "lat": -16.9,
-          "lon": 124.6,
-          "from": "2026-11-29",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 7896 ha"
+          "lon": 133.1,
+          "from": "2026-11-30",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 7525 ha"
         },
         {
-          "id": "WF-1034200",
+          "id": "WF-1034194",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
-          "place": "Australia",
-          "lat": -16.8,
-          "lon": 126,
-          "from": "2026-11-29",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 5852 ha"
+          "place": "Burkina Faso",
+          "lat": 13.6,
+          "lon": -1.7,
+          "from": "2026-11-30",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 7104 ha"
         },
         {
-          "id": "WF-1034199",
+          "id": "WF-1034206",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
-          "place": "Australia",
-          "lat": -22.1,
-          "lon": 140.1,
-          "from": "2026-11-29",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 5249 ha"
+          "place": "Nigeria",
+          "lat": 11.9,
+          "lon": 4.6,
+          "from": "2026-11-30",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 7212 ha"
         },
         {
-          "id": "WF-1034182",
+          "id": "WF-1034219",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
-          "place": "Australia",
-          "lat": -18.5,
-          "lon": 133.6,
-          "from": "2026-11-29",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 6569 ha"
-        },
-        {
-          "id": "WF-1034181",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Australia",
-          "lat": -17.2,
-          "lon": 124,
-          "from": "2026-11-29",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 5685 ha"
-        },
-        {
-          "id": "WF-1034171",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Australia",
-          "lat": -17.8,
-          "lon": 126,
-          "from": "2026-11-29",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 7723 ha"
+          "place": "Benin, Niger",
+          "lat": 12.3,
+          "lon": 2.7,
+          "from": "2026-11-30",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 5268 ha"
         },
         {
           "id": "WF-1034168",
@@ -943,6 +967,42 @@
           "severity": "Green impact for forestfire in 10171 ha"
         },
         {
+          "id": "WF-1034171",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -17.8,
+          "lon": 126,
+          "from": "2026-11-29",
+          "to": "2026-12-02",
+          "severity": "Green impact for forestfire in 7723 ha"
+        },
+        {
+          "id": "WF-1034182",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -18.5,
+          "lon": 133.6,
+          "from": "2026-11-29",
+          "to": "2026-12-02",
+          "severity": "Green impact for forestfire in 6569 ha"
+        },
+        {
+          "id": "WF-1034200",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -16.8,
+          "lon": 126,
+          "from": "2026-11-29",
+          "to": "2026-12-02",
+          "severity": "Green impact for forestfire in 5852 ha"
+        },
+        {
           "id": "WF-1034156",
           "type": "wildfire",
           "alert": "green",
@@ -951,176 +1011,116 @@
           "lat": -17.4,
           "lon": 124.4,
           "from": "2026-11-29",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 16495 ha"
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 17388 ha"
         },
         {
-          "id": "FL-1104312",
-          "type": "flood",
-          "alert": "green",
-          "score": 1,
-          "place": "Philippines",
-          "lat": 14.3,
-          "lon": 122.5,
-          "from": "2026-11-29",
-          "to": "2026-12-01",
-          "severity": "Magnitude 0 "
-        },
-        {
-          "id": "FL-1104308",
-          "type": "flood",
-          "alert": "green",
-          "score": 1,
-          "place": "Lebanon",
-          "lat": 34.4,
-          "lon": 35.9,
-          "from": "2026-11-29",
-          "to": "2026-12-01",
-          "severity": "Magnitude 0 "
-        },
-        {
-          "id": "WF-1034159",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Australia",
-          "lat": -20.9,
-          "lon": 140.8,
-          "from": "2026-11-28",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 5388 ha"
-        },
-        {
-          "id": "WF-1034187",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "South Sudan",
-          "lat": 5.8,
-          "lon": 31,
-          "from": "2026-11-28",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 5223 ha"
-        },
-        {
-          "id": "WF-1034186",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "South Sudan",
-          "lat": 9.8,
-          "lon": 32.3,
-          "from": "2026-11-28",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 5039 ha"
-        },
-        {
-          "id": "WF-1034190",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "South Sudan",
-          "lat": 6.7,
-          "lon": 30.3,
-          "from": "2026-11-28",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 6874 ha"
-        },
-        {
-          "id": "WF-1034189",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Central African Republic, Chad",
-          "lat": 9.4,
-          "lon": 21.1,
-          "from": "2026-11-28",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 6529 ha"
-        },
-        {
-          "id": "WF-1034188",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "South Africa",
-          "lat": -32,
-          "lon": 22.7,
-          "from": "2026-11-28",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 6361 ha"
-        },
-        {
-          "id": "WF-1034208",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Australia",
-          "lat": -15.4,
-          "lon": 133.4,
-          "from": "2026-11-28",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 5106 ha"
-        },
-        {
-          "id": "WF-1034207",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Australia",
-          "lat": -24.4,
-          "lon": 135.7,
-          "from": "2026-11-28",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 5164 ha"
-        },
-        {
-          "id": "WF-1034184",
+          "id": "WF-1034160",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
           "place": "Australia",
           "lat": -16.9,
-          "lon": 129.5,
-          "from": "2026-11-28",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 8346 ha"
+          "lon": 124.6,
+          "from": "2026-11-29",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 7998 ha"
         },
         {
-          "id": "WF-1034183",
+          "id": "WF-1034181",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
           "place": "Australia",
-          "lat": -17,
-          "lon": 131.8,
-          "from": "2026-11-28",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 15482 ha"
+          "lat": -17.2,
+          "lon": 124,
+          "from": "2026-11-29",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 5701 ha"
         },
         {
-          "id": "WF-1034161",
+          "id": "WF-1034199",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
           "place": "Australia",
-          "lat": -21,
-          "lon": 123.6,
-          "from": "2026-11-28",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 11451 ha"
+          "lat": -22.1,
+          "lon": 140.1,
+          "from": "2026-11-29",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 5380 ha"
         },
         {
-          "id": "WF-1034157",
+          "id": "WF-1034211",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
           "place": "Australia",
-          "lat": -19.6,
-          "lon": 123.4,
-          "from": "2026-11-28",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 7907 ha"
+          "lat": -17.2,
+          "lon": 122.3,
+          "from": "2026-11-29",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 5874 ha"
+        },
+        {
+          "id": "WF-1034212",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -17.1,
+          "lon": 124.1,
+          "from": "2026-11-29",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 7397 ha"
+        },
+        {
+          "id": "WF-1034215",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -14.8,
+          "lon": 127.4,
+          "from": "2026-11-29",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 5141 ha"
+        },
+        {
+          "id": "WF-1034216",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -16.5,
+          "lon": 132.2,
+          "from": "2026-11-29",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 6222 ha"
+        },
+        {
+          "id": "WF-1034217",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Nigeria",
+          "lat": 12.3,
+          "lon": 6,
+          "from": "2026-11-29",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 5381 ha"
+        },
+        {
+          "id": "WF-1034220",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -16,
+          "lon": 131,
+          "from": "2026-11-29",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 6097 ha"
         },
         {
           "id": "WF-1034143",
@@ -1135,28 +1135,136 @@
           "severity": "Green impact for forestfire in 11990 ha"
         },
         {
-          "id": "WF-1034158",
+          "id": "WF-1034157",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
-          "place": "Brazil",
-          "lat": -4.7,
-          "lon": -46.7,
-          "from": "2026-11-27",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 5432 ha"
+          "place": "Australia",
+          "lat": -19.6,
+          "lon": 123.4,
+          "from": "2026-11-28",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 8200 ha"
         },
         {
-          "id": "WF-1034191",
+          "id": "WF-1034161",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
-          "place": "Chad",
-          "lat": 9.7,
-          "lon": 18.5,
-          "from": "2026-11-27",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 5098 ha"
+          "place": "Australia",
+          "lat": -21,
+          "lon": 123.6,
+          "from": "2026-11-28",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 11520 ha"
+        },
+        {
+          "id": "WF-1034183",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -17,
+          "lon": 131.8,
+          "from": "2026-11-28",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 16520 ha"
+        },
+        {
+          "id": "WF-1034184",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -16.9,
+          "lon": 129.5,
+          "from": "2026-11-28",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 9834 ha"
+        },
+        {
+          "id": "WF-1034188",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "South Africa",
+          "lat": -32,
+          "lon": 22.7,
+          "from": "2026-11-28",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 7015 ha"
+        },
+        {
+          "id": "WF-1034189",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Central African Republic, Chad",
+          "lat": 9.4,
+          "lon": 21.1,
+          "from": "2026-11-28",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 6650 ha"
+        },
+        {
+          "id": "WF-1034207",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -24.4,
+          "lon": 135.7,
+          "from": "2026-11-28",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 6081 ha"
+        },
+        {
+          "id": "WF-1034208",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -15.4,
+          "lon": 133.4,
+          "from": "2026-11-28",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 6344 ha"
+        },
+        {
+          "id": "WF-1034221",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Côte d'Ivoire",
+          "lat": 9.2,
+          "lon": -3.9,
+          "from": "2026-11-28",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 6914 ha"
+        },
+        {
+          "id": "WF-1034222",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -17.1,
+          "lon": 127.4,
+          "from": "2026-11-28",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 8781 ha"
+        },
+        {
+          "id": "WF-1034227",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Ghana",
+          "lat": 9.8,
+          "lon": -2,
+          "from": "2026-11-28",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 7524 ha"
         },
         {
           "id": "WF-1034150",
@@ -1169,30 +1277,6 @@
           "from": "2026-11-27",
           "to": "2026-12-02",
           "severity": "Green impact for forestfire in 6106 ha"
-        },
-        {
-          "id": "WF-1034203",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Australia",
-          "lat": -16.8,
-          "lon": 125.9,
-          "from": "2026-11-27",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 7636 ha"
-        },
-        {
-          "id": "WF-1034202",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Australia",
-          "lat": -18.2,
-          "lon": 133.3,
-          "from": "2026-11-27",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 5474 ha"
         },
         {
           "id": "WF-1034201",
@@ -1215,56 +1299,68 @@
           "lat": -17.5,
           "lon": 122.8,
           "from": "2026-11-27",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 9033 ha"
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 9345 ha"
         },
         {
-          "id": "WF-1034114",
+          "id": "WF-1034202",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
-          "place": "South Sudan",
-          "lat": 8.3,
-          "lon": 31.5,
-          "from": "2026-11-26",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 6227 ha"
+          "place": "Australia",
+          "lat": -18.2,
+          "lon": 133.3,
+          "from": "2026-11-27",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 5504 ha"
         },
         {
-          "id": "WF-1034152",
+          "id": "WF-1034203",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
-          "place": "Mali",
-          "lat": 15.8,
-          "lon": 0,
-          "from": "2026-11-26",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 5176 ha"
+          "place": "Australia",
+          "lat": -16.9,
+          "lon": 125.9,
+          "from": "2026-11-27",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 9935 ha"
         },
         {
-          "id": "WF-1034151",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "South Sudan",
-          "lat": 9.2,
-          "lon": 31.9,
-          "from": "2026-11-26",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 5755 ha"
-        },
-        {
-          "id": "WF-1034192",
+          "id": "WF-1034223",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
           "place": "Ghana",
-          "lat": 9.9,
-          "lon": -1.1,
+          "lat": 9.3,
+          "lon": -2.2,
+          "from": "2026-11-27",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 5605 ha"
+        },
+        {
+          "id": "WF-1034224",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -15.9,
+          "lon": 131.3,
+          "from": "2026-11-27",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 5109 ha"
+        },
+        {
+          "id": "WF-1034133",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Benin, Burkina Faso, Togo",
+          "lat": 10.9,
+          "lon": 1.2,
           "from": "2026-11-26",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 5796 ha"
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 12654 ha"
         },
         {
           "id": "WF-1034153",
@@ -1275,20 +1371,32 @@
           "lat": 9.3,
           "lon": 21,
           "from": "2026-11-26",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 14118 ha"
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 15277 ha"
         },
         {
-          "id": "WF-1034133",
+          "id": "WF-1034192",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
-          "place": "Togo, Benin, Burkina Faso",
-          "lat": 10.9,
-          "lon": 1.2,
+          "place": "Ghana",
+          "lat": 9.9,
+          "lon": -1.1,
           "from": "2026-11-26",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 12185 ha"
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 5920 ha"
+        },
+        {
+          "id": "WF-1034228",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Brazil",
+          "lat": -0.1,
+          "lon": -50.8,
+          "from": "2026-11-26",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 5181 ha"
         },
         {
           "id": "WF-1034204",
@@ -1303,16 +1411,16 @@
           "severity": "Green impact for forestfire in 5068 ha"
         },
         {
-          "id": "WF-1034163",
+          "id": "WF-1034134",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
-          "place": "Brazil",
-          "lat": -0.2,
-          "lon": -51.5,
+          "place": "South Sudan, Ethiopia",
+          "lat": 8.7,
+          "lon": 33.7,
           "from": "2026-11-25",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 8620 ha"
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 8075 ha"
         },
         {
           "id": "WF-1034154",
@@ -1323,56 +1431,20 @@
           "lat": 9,
           "lon": 21.5,
           "from": "2026-11-25",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 13856 ha"
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 14257 ha"
         },
         {
-          "id": "WF-1034134",
+          "id": "WF-1034163",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
-          "place": "Ethiopia, South Sudan",
-          "lat": 8.7,
-          "lon": 33.7,
+          "place": "Brazil",
+          "lat": -0.2,
+          "lon": -51.5,
           "from": "2026-11-25",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 7747 ha"
-        },
-        {
-          "id": "WF-1034119",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "South Sudan",
-          "lat": 8,
-          "lon": 29.8,
-          "from": "2026-11-24",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 6285 ha"
-        },
-        {
-          "id": "WF-1034165",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "South Sudan",
-          "lat": 4.9,
-          "lon": 32.3,
-          "from": "2026-11-24",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 5302 ha"
-        },
-        {
-          "id": "WF-1034209",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Ghana",
-          "lat": 9.2,
-          "lon": -2.2,
-          "from": "2026-11-24",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 7458 ha"
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 8939 ha"
         },
         {
           "id": "WF-1034145",
@@ -1395,44 +1467,20 @@
           "lat": 8.2,
           "lon": 33.5,
           "from": "2026-11-24",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 10272 ha"
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 13386 ha"
         },
         {
-          "id": "WF-1034099",
+          "id": "WF-1034209",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
-          "place": "South Sudan",
-          "lat": 7.6,
-          "lon": 32.3,
-          "from": "2026-11-23",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 6300 ha"
-        },
-        {
-          "id": "WF-1034169",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Cameroon, Nigeria",
-          "lat": 8.1,
-          "lon": 12.5,
-          "from": "2026-11-23",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 6140 ha"
-        },
-        {
-          "id": "WF-1034195",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Nigeria",
-          "lat": 9.1,
-          "lon": 10.7,
-          "from": "2026-11-23",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 7529 ha"
+          "place": "Ghana",
+          "lat": 9.2,
+          "lon": -2.2,
+          "from": "2026-11-24",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 8780 ha"
         },
         {
           "id": "WF-1034037",
@@ -1443,68 +1491,20 @@
           "lat": -39.8,
           "lon": 148,
           "from": "2026-11-23",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 20523 ha"
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 20531 ha"
         },
         {
-          "id": "WF-1034093",
+          "id": "WF-1034195",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
-          "place": "Australia",
-          "lat": -15.5,
-          "lon": 125.4,
-          "from": "2026-11-22",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 8842 ha"
-        },
-        {
-          "id": "WF-1034079",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Australia",
-          "lat": -14.5,
-          "lon": 126.1,
-          "from": "2026-11-22",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 6076 ha"
-        },
-        {
-          "id": "WF-1034176",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Australia",
-          "lat": -19.5,
-          "lon": 144.9,
-          "from": "2026-11-22",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 5580 ha"
-        },
-        {
-          "id": "WF-1034136",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Benin, Niger, Burkina Faso",
-          "lat": 12.1,
-          "lon": 2.5,
-          "from": "2026-11-22",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 17602 ha"
-        },
-        {
-          "id": "WF-1034127",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Brazil",
-          "lat": -3.4,
-          "lon": -54,
-          "from": "2026-11-22",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 7391 ha"
+          "place": "Nigeria",
+          "lat": 9.1,
+          "lon": 10.7,
+          "from": "2026-11-23",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 9183 ha"
         },
         {
           "id": "WF-1034122",
@@ -1519,40 +1519,52 @@
           "severity": "Green impact for forestfire in 7475 ha"
         },
         {
-          "id": "FL-1104297",
-          "type": "flood",
-          "alert": "green",
-          "score": 1,
-          "place": "Thailand",
-          "lat": 8.5,
-          "lon": 98.9,
-          "from": "2026-11-22",
-          "to": "2026-12-01",
-          "severity": "Magnitude 0 "
-        },
-        {
-          "id": "WF-1034148",
+          "id": "WF-1034079",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
-          "place": "South Sudan",
-          "lat": 9,
-          "lon": 32.7,
-          "from": "2026-11-21",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 11058 ha"
+          "place": "Australia",
+          "lat": -14.5,
+          "lon": 126.1,
+          "from": "2026-11-22",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 6115 ha"
         },
         {
-          "id": "WF-1034164",
+          "id": "WF-1034127",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
           "place": "Brazil",
-          "lat": -0.5,
-          "lon": -49.6,
-          "from": "2026-11-21",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 6350 ha"
+          "lat": -3.4,
+          "lon": -54,
+          "from": "2026-11-22",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 7776 ha"
+        },
+        {
+          "id": "WF-1034136",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Benin, Niger, Burkina Faso",
+          "lat": 12.1,
+          "lon": 2.5,
+          "from": "2026-11-22",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 18774 ha"
+        },
+        {
+          "id": "WF-1034176",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -19.5,
+          "lon": 144.9,
+          "from": "2026-11-22",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 6487 ha"
         },
         {
           "id": "WF-1034100",
@@ -1575,20 +1587,20 @@
           "lat": -14.4,
           "lon": 126.1,
           "from": "2026-11-21",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 13558 ha"
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 13914 ha"
         },
         {
-          "id": "WF-1034196",
+          "id": "WF-1034164",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
           "place": "Brazil",
-          "lat": -1,
-          "lon": -53.2,
-          "from": "2026-11-20",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 5416 ha"
+          "lat": -0.5,
+          "lon": -49.6,
+          "from": "2026-11-21",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 6529 ha"
         },
         {
           "id": "WF-1034146",
@@ -1599,8 +1611,20 @@
           "lat": -8.9,
           "lon": 143.3,
           "from": "2026-11-20",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 5241 ha"
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 5327 ha"
+        },
+        {
+          "id": "WF-1034196",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Brazil",
+          "lat": -1,
+          "lon": -53.2,
+          "from": "2026-11-20",
+          "to": "2026-12-03",
+          "severity": "Green impact for forestfire in 5637 ha"
         },
         {
           "id": "WF-1034173",
@@ -1615,124 +1639,16 @@
           "severity": "Green impact for forestfire in 5336 ha"
         },
         {
-          "id": "WF-1034108",
+          "id": "WF-1034021",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
           "place": "Brazil",
-          "lat": -2.2,
-          "lon": -46.5,
-          "from": "2026-11-18",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 6058 ha"
-        },
-        {
-          "id": "WF-1033985",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "South Africa",
-          "lat": -34.4,
-          "lon": 20.6,
-          "from": "2026-11-18",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 38009 ha"
-        },
-        {
-          "id": "WF-1034074",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Madagascar",
-          "lat": -15.5,
-          "lon": 48.3,
-          "from": "2026-11-17",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 5901 ha"
-        },
-        {
-          "id": "WF-1034123",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Sudan, South Sudan",
-          "lat": 9.7,
-          "lon": 27.2,
-          "from": "2026-11-17",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 5978 ha"
-        },
-        {
-          "id": "WF-1034174",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Brazil",
-          "lat": -3.2,
-          "lon": -54.6,
+          "lat": -1.2,
+          "lon": -51.8,
           "from": "2026-11-17",
           "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 10939 ha"
-        },
-        {
-          "id": "WF-1034166",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Madagascar",
-          "lat": -15.7,
-          "lon": 48.2,
-          "from": "2026-11-17",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 8578 ha"
-        },
-        {
-          "id": "WF-1034128",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Australia",
-          "lat": -13.9,
-          "lon": 126.9,
-          "from": "2026-11-17",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 12848 ha"
-        },
-        {
-          "id": "WF-1034075",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Madagascar",
-          "lat": -18.8,
-          "lon": 44.5,
-          "from": "2026-11-17",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 6703 ha"
-        },
-        {
-          "id": "WF-1034105",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Australia",
-          "lat": -19.3,
-          "lon": 124.1,
-          "from": "2026-11-17",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 14467 ha"
-        },
-        {
-          "id": "WF-1034084",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "Brazil",
-          "lat": 1.7,
-          "lon": -50.6,
-          "from": "2026-11-17",
-          "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 18169 ha"
+          "severity": "Green impact for forestfire in 7505 ha"
         },
         {
           "id": "WF-1034050",
@@ -1747,63 +1663,87 @@
           "severity": "Green impact for forestfire in 11154 ha"
         },
         {
-          "id": "WF-1034021",
+          "id": "WF-1034075",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Madagascar",
+          "lat": -18.8,
+          "lon": 44.5,
+          "from": "2026-11-17",
+          "to": "2026-12-02",
+          "severity": "Green impact for forestfire in 6703 ha"
+        },
+        {
+          "id": "WF-1034084",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
           "place": "Brazil",
-          "lat": -1.2,
-          "lon": -51.8,
+          "lat": 1.7,
+          "lon": -50.6,
           "from": "2026-11-17",
           "to": "2026-12-02",
-          "severity": "Green impact for forestfire in 7505 ha"
+          "severity": "Green impact for forestfire in 18169 ha"
         },
         {
-          "id": "WF-1034044",
+          "id": "WF-1034105",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -19.3,
+          "lon": 124.1,
+          "from": "2026-11-17",
+          "to": "2026-12-02",
+          "severity": "Green impact for forestfire in 14467 ha"
+        },
+        {
+          "id": "WF-1034128",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -13.9,
+          "lon": 126.9,
+          "from": "2026-11-17",
+          "to": "2026-12-02",
+          "severity": "Green impact for forestfire in 12848 ha"
+        },
+        {
+          "id": "WF-1034166",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
           "place": "Madagascar",
-          "lat": -15.6,
-          "lon": 48.4,
-          "from": "2026-11-16",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 7741 ha"
+          "lat": -15.7,
+          "lon": 48.2,
+          "from": "2026-11-17",
+          "to": "2026-12-02",
+          "severity": "Green impact for forestfire in 8578 ha"
         },
         {
-          "id": "WF-1034051",
+          "id": "WF-1034174",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
-          "place": "Madagascar",
-          "lat": -15.6,
-          "lon": 48.3,
-          "from": "2026-11-16",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 7715 ha"
+          "place": "Brazil",
+          "lat": -3.2,
+          "lon": -54.6,
+          "from": "2026-11-17",
+          "to": "2026-12-02",
+          "severity": "Green impact for forestfire in 10939 ha"
         },
         {
-          "id": "WF-1034185",
-          "type": "wildfire",
-          "alert": "green",
-          "score": 1,
-          "place": "India",
-          "lat": 25.7,
-          "lon": 78.1,
-          "from": "2026-11-16",
-          "to": "2026-12-01",
-          "severity": "Green impact for forestfire in 6826 ha"
-        },
-        {
-          "id": "FL-1104292",
+          "id": "FL-1104290",
           "type": "flood",
           "alert": "green",
           "score": 1,
-          "place": "Türkiye",
-          "lat": 41.4,
-          "lon": 28.5,
-          "from": "2026-11-16",
-          "to": "2026-12-01",
+          "place": "United States",
+          "lat": 34.1,
+          "lon": -118.9,
+          "from": "2026-11-17",
+          "to": "2026-12-02",
           "severity": "Magnitude 0 "
         },
         {
@@ -1827,7 +1767,7 @@
           "lat": 4.4,
           "lon": 97,
           "from": "2026-10-24",
-          "to": "2026-12-01",
+          "to": "2026-12-02",
           "severity": "Magnitude 0 "
         }
       ]
@@ -1835,7 +1775,7 @@
     "migrants": {
       "ok": true,
       "stale": false,
-      "lastOk": "2026-12-03T02:05:50.207Z",
+      "lastOk": "2026-12-04T04:10:10.679Z",
       "license": "CC BY 4.0",
       "credit": "IOM's Missing Migrants Project (SDG 10.7.3), processed by Our World in Data; daily ration computed by IN/UTERO",
       "url": "https://missingmigrants.iom.int/",
@@ -1963,7 +1903,7 @@
     "wbl": {
       "ok": true,
       "stale": false,
-      "lastOk": "2026-12-03T02:05:50.207Z",
+      "lastOk": "2026-12-04T04:10:10.679Z",
       "license": "CC BY 4.0",
       "credit": "World Bank, Women, Business and the Law (SG.LAW.INDX), processed by Our World in Data; reforms, setbacks and daily ration computed by IN/UTERO",
       "url": "https://wbl.worldbank.org/",
@@ -2495,14 +2435,15 @@
     "network": {
       "ok": true,
       "stale": false,
-      "lastOk": "2026-12-03T02:05:50.207Z",
+      "lastOk": "2026-12-04T04:10:10.679Z",
       "license": "CC BY-NC 4.0",
       "credit": "Cloudflare Radar (internet outages and DDoS attack data)",
       "url": "https://radar.cloudflare.com/",
       "metrics": {
-        "outages7d": 1,
+        "outages7d": 2,
         "ongoing": 0,
         "byCause": {
+          "network_problem": 1,
           "cable_cut": 1
         },
         "governmentDirected": 0,
@@ -2510,17 +2451,31 @@
           "layer": "layer3",
           "code": "US",
           "place": "United States",
-          "share": 52.473967
+          "share": 68.220749
         },
         "topL7": {
           "layer": "layer7",
           "code": "US",
           "place": "United States",
-          "share": 54.31917
+          "share": 56.248165
         },
         "attackErrors": []
       },
       "points": [
+        {
+          "type": "outage",
+          "id": "cf-outage-1757",
+          "cause": "network_problem",
+          "kind": "network",
+          "places": [],
+          "codes": [],
+          "networks": [
+            "COLOMBIA TELECOMUNICACIONES S.A. ESP"
+          ],
+          "scope": null,
+          "from": "2026-12-03",
+          "to": "2026-12-03"
+        },
         {
           "type": "outage",
           "id": "cf-outage-1756",
@@ -2540,145 +2495,175 @@
           "layer": "layer3",
           "code": "US",
           "place": "United States",
-          "share": 52.473967
+          "share": 68.220749
         },
         {
           "type": "attack",
           "layer": "layer3",
           "code": "HK",
           "place": "Hong Kong",
-          "share": 33.53702
-        },
-        {
-          "type": "attack",
-          "layer": "layer3",
-          "code": "PH",
-          "place": "Philippines",
-          "share": 4.840598
-        },
-        {
-          "type": "attack",
-          "layer": "layer3",
-          "code": "IN",
-          "place": "India",
-          "share": 4.816904
+          "share": 16.798615
         },
         {
           "type": "attack",
           "layer": "layer3",
           "code": "BR",
           "place": "Brazil",
-          "share": 1.889112
+          "share": 10.777249
         },
         {
           "type": "attack",
           "layer": "layer3",
-          "code": "KR",
-          "place": "Korea, South",
-          "share": 1.001401
+          "code": "IN",
+          "place": "India",
+          "share": 1.060994
+        },
+        {
+          "type": "attack",
+          "layer": "layer3",
+          "code": "DE",
+          "place": "Germany",
+          "share": 0.91914
+        },
+        {
+          "type": "attack",
+          "layer": "layer3",
+          "code": "PH",
+          "place": "Philippines",
+          "share": 0.726417
         },
         {
           "type": "attack",
           "layer": "layer3",
           "code": "CA",
           "place": "Canada",
-          "share": 0.834313
+          "share": 0.42742
+        },
+        {
+          "type": "attack",
+          "layer": "layer3",
+          "code": "JP",
+          "place": "Japan",
+          "share": 0.385897
         },
         {
           "type": "attack",
           "layer": "layer3",
           "code": "CN",
           "place": "China",
-          "share": 0.42276
+          "share": 0.27597
         },
         {
           "type": "attack",
           "layer": "layer3",
           "code": "BG",
           "place": "Bulgaria",
-          "share": 0.081777
-        },
-        {
-          "type": "attack",
-          "layer": "layer3",
-          "code": "DE",
-          "place": "Germany",
-          "share": 0.02755
+          "share": 0.232755
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "US",
           "place": "United States",
-          "share": 54.31917
+          "share": 56.248165
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "CA",
           "place": "Canada",
-          "share": 7.289048
-        },
-        {
-          "type": "attack",
-          "layer": "layer7",
-          "code": "GB",
-          "place": "United Kingdom",
-          "share": 5.667866
+          "share": 5.441414
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "IL",
           "place": "Israel",
-          "share": 3.408989
+          "share": 3.319347
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "MY",
           "place": "Malaysia",
-          "share": 2.986957
+          "share": 3.091838
         },
         {
           "type": "attack",
           "layer": "layer7",
-          "code": "FR",
-          "place": "France",
-          "share": 2.28049
+          "code": "GB",
+          "place": "United Kingdom",
+          "share": 3.047178
         },
         {
           "type": "attack",
           "layer": "layer7",
-          "code": "DE",
-          "place": "Germany",
-          "share": 2.275826
-        },
-        {
-          "type": "attack",
-          "layer": "layer7",
-          "code": "CN",
-          "place": "China",
-          "share": 1.928453
+          "code": "TR",
+          "place": "Turkey",
+          "share": 2.902027
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "CY",
           "place": "Cyprus",
-          "share": 1.374168
+          "share": 2.29161
         },
         {
           "type": "attack",
           "layer": "layer7",
-          "code": "IN",
-          "place": "India",
-          "share": 1.360788
+          "code": "DE",
+          "place": "Germany",
+          "share": 2.23355
+        },
+        {
+          "type": "attack",
+          "layer": "layer7",
+          "code": "CN",
+          "place": "China",
+          "share": 2.005147
+        },
+        {
+          "type": "attack",
+          "layer": "layer7",
+          "code": "FR",
+          "place": "France",
+          "share": 1.850417
         }
       ]
     }
   },
-  "events": [],
+  "events": [
+    {
+      "source": "heat",
+      "date": "2026-12-03",
+      "place": "Tokyo",
+      "value": 6.4,
+      "unit": "C above 1991-2020 mean"
+    },
+    {
+      "source": "heat",
+      "date": "2026-12-03",
+      "place": "Sydney",
+      "value": 12.8,
+      "unit": "C above 1991-2020 mean"
+    },
+    {
+      "source": "heat",
+      "date": "2026-12-02",
+      "place": "Lima",
+      "value": 5.3,
+      "unit": "C above 1991-2020 mean"
+    },
+    {
+      "source": "network",
+      "eventId": "cf-outage-1757",
+      "date": "2026-12-03",
+      "place": "COLOMBIA TELECOMUNICACIONES S.A. ESP",
+      "value": "network_problem",
+      "unit": "internet outage — network"
+    }
+  ],
   "dose": [
     {
       "source": "migrants",
