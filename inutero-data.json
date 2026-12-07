@@ -1,179 +1,175 @@
 {
-  "generated": "2026-12-06T11:47:50.938Z",
+  "generated": "2026-12-07T13:12:13.151Z",
   "gestation": {
     "day0": "2026-12-26",
     "day": null,
     "cycle": 0,
-    "daysToStart": 20
+    "daysToStart": 19
   },
   "sources": {
     "heat": {
       "ok": true,
       "stale": false,
-      "lastOk": "2026-12-06T11:47:50.938Z",
+      "lastOk": "2026-12-07T13:12:13.151Z",
       "license": "CC BY 4.0",
       "credit": "Weather data by Open-Meteo.com (ERA5 baseline 1991-2020; anomalies computed by IN/UTERO)",
       "url": "https://open-meteo.com/",
       "metrics": {
-        "meanAnomaly": 1.4,
-        "hotShare": 0.14,
-        "maxTmax": 34.5
+        "meanAnomaly": 2,
+        "hotShare": 0.27,
+        "maxTmax": 34.9
       },
       "points": [
         {
           "name": "Delhi",
-          "date": "2026-12-05",
-          "tmax": 23.1,
-          "anomaly": -1
+          "date": "2026-12-06",
+          "tmax": 23.9,
+          "anomaly": 0
         },
         {
           "name": "Karachi",
-          "date": "2026-12-05",
-          "tmax": 29,
-          "anomaly": 1.3
+          "date": "2026-12-06",
+          "tmax": 29.5,
+          "anomaly": 1.9
         },
         {
           "name": "Dhaka",
-          "date": "2026-12-05",
-          "tmax": 27,
-          "anomaly": 0.5
+          "date": "2026-12-06",
+          "tmax": 25.9,
+          "anomaly": -0.5
         },
         {
           "name": "Riyadh",
-          "date": "2026-12-05",
-          "tmax": 25.2,
-          "anomaly": 2.9
+          "date": "2026-12-06",
+          "tmax": 29.2,
+          "anomaly": 7
         },
         {
           "name": "Tehran",
-          "date": "2026-12-05",
-          "tmax": 12.3,
-          "anomaly": 3.2
+          "date": "2026-12-06",
+          "tmax": 10,
+          "anomaly": 1.1
         },
         {
           "name": "Cairo",
-          "date": "2026-12-05",
-          "tmax": 19.2,
-          "anomaly": -2.9
+          "date": "2026-12-06",
+          "tmax": 19.4,
+          "anomaly": -2.5
         },
         {
           "name": "Lagos",
-          "date": "2026-12-05",
-          "tmax": 30.3,
-          "anomaly": 0.2
+          "date": "2026-12-06",
+          "tmax": 31,
+          "anomaly": 0.9
         },
         {
           "name": "Kinshasa",
-          "date": "2026-12-05",
-          "tmax": 29.2,
-          "anomaly": 0.3
-        },
-        {
-          "name": "Johannesburg",
-          "date": "2026-12-05",
-          "tmax": 25.9,
-          "anomaly": 1.9
-        },
-        {
-          "name": "Madrid",
-          "date": "2026-12-05",
-          "tmax": 9.2,
-          "anomaly": -1.3
-        },
-        {
-          "name": "Rome",
-          "date": "2026-12-05",
-          "tmax": 11.6,
-          "anomaly": -1.8
-        },
-        {
-          "name": "Moscow",
-          "date": "2026-12-05",
-          "tmax": -4.5,
-          "anomaly": -2.3
-        },
-        {
-          "name": "Beijing",
-          "date": "2026-12-05",
-          "tmax": 5.2,
-          "anomaly": 0.8
-        },
-        {
-          "name": "Tokyo",
-          "date": "2026-12-05",
-          "tmax": 16.5,
-          "anomaly": 4.4
-        },
-        {
-          "name": "Manila",
-          "date": "2026-12-05",
-          "tmax": 33.4,
-          "anomaly": 4.7
-        },
-        {
-          "name": "Jakarta",
-          "date": "2026-12-05",
-          "tmax": 34.5,
-          "anomaly": 5
-        },
-        {
-          "name": "Sydney",
-          "date": "2026-12-05",
-          "tmax": 26.4,
+          "date": "2026-12-06",
+          "tmax": 31.5,
           "anomaly": 2.6
         },
         {
+          "name": "Johannesburg",
+          "date": "2026-12-06",
+          "tmax": 25.2,
+          "anomaly": 1.2
+        },
+        {
+          "name": "Madrid",
+          "date": "2026-12-06",
+          "tmax": 10.7,
+          "anomaly": 0.2
+        },
+        {
+          "name": "Rome",
+          "date": "2026-12-06",
+          "tmax": 12.7,
+          "anomaly": -0.6
+        },
+        {
+          "name": "Moscow",
+          "date": "2026-12-06",
+          "tmax": -2.7,
+          "anomaly": -0.4
+        },
+        {
+          "name": "Beijing",
+          "date": "2026-12-06",
+          "tmax": 4.2,
+          "anomaly": -0.1
+        },
+        {
+          "name": "Tokyo",
+          "date": "2026-12-06",
+          "tmax": 19.3,
+          "anomaly": 7.4
+        },
+        {
+          "name": "Manila",
+          "date": "2026-12-06",
+          "tmax": 33.2,
+          "anomaly": 4.5
+        },
+        {
+          "name": "Jakarta",
+          "date": "2026-12-06",
+          "tmax": 34.9,
+          "anomaly": 5.5
+        },
+        {
+          "name": "Sydney",
+          "date": "2026-12-07",
+          "tmax": 29.4,
+          "anomaly": 5.5
+        },
+        {
           "name": "Phoenix",
-          "date": "2026-12-05",
-          "tmax": 17.6,
-          "anomaly": -1.6
+          "date": "2026-12-06",
+          "tmax": 18.1,
+          "anomaly": -0.9
         },
         {
           "name": "New York",
-          "date": "2026-12-05",
-          "tmax": 19.8,
-          "anomaly": 12.1
+          "date": "2026-12-06",
+          "tmax": 12.5,
+          "anomaly": 5
         },
         {
           "name": "Mexico City",
-          "date": "2026-12-05",
-          "tmax": 22.5,
-          "anomaly": 1.9
+          "date": "2026-12-06",
+          "tmax": 22.4,
+          "anomaly": 1.8
         },
         {
           "name": "Lima",
-          "date": "2026-12-05",
-          "tmax": 27.9,
-          "anomaly": 5.8
+          "date": "2026-12-06",
+          "tmax": 28.5,
+          "anomaly": 6.4
         },
         {
           "name": "Sao Paulo",
-          "date": "2026-12-05",
-          "tmax": 19.7,
-          "anomaly": -5.8
+          "date": "2026-12-06",
+          "tmax": 23.1,
+          "anomaly": -2.4
         }
       ]
     },
     "co2": {
       "ok": true,
       "stale": false,
-      "lastOk": "2026-12-06T11:47:50.938Z",
+      "lastOk": "2026-12-07T13:12:13.151Z",
       "license": "CC0 1.0",
       "credit": "Atmospheric CO2 at Mauna Loa Observatory (Maunakea Dec 2022 - Jul 2023), NOAA Global Monitoring Laboratory (Lan, Tans & Thoning) and Scripps Institution of Oceanography (Keeling)",
       "url": "https://gml.noaa.gov/ccgg/trends/",
       "metrics": {
-        "ppm": 429.6,
-        "date": "2026-12-04",
-        "yoyDelta": 2.44,
-        "mean30": 429.4,
-        "abovePreindustrial": 0.53,
+        "ppm": 431.9,
+        "date": "2026-12-05",
+        "yoyDelta": 4.77,
+        "mean30": 429.5,
+        "abovePreindustrial": 0.54,
         "record": 434
       },
       "points": [
-        {
-          "date": "2026-11-05",
-          "ppm": 428.57
-        },
         {
           "date": "2026-11-06",
           "ppm": 428.25
@@ -269,12 +265,16 @@
         {
           "date": "2026-12-04",
           "ppm": 429.56
+        },
+        {
+          "date": "2026-12-05",
+          "ppm": 431.89
         }
       ]
     },
     "disasters": {
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "lastOk": "2026-12-06T11:47:50.938Z",
       "license": "CC BY 4.0",
       "credit": "Global Disaster Alert and Coordination System, GDACS (European Union / UN OCHA)",
@@ -1783,12 +1783,13 @@
           "to": "2026-12-04",
           "severity": "Minor impact for agricultural drought in 45190 km2"
         }
-      ]
+      ],
+      "error": "HTTP 503"
     },
     "migrants": {
       "ok": true,
       "stale": false,
-      "lastOk": "2026-12-06T11:47:50.938Z",
+      "lastOk": "2026-12-07T13:12:13.151Z",
       "license": "CC BY 4.0",
       "credit": "IOM's Missing Migrants Project (SDG 10.7.3), processed by Our World in Data; daily ration computed by IN/UTERO",
       "url": "https://missingmigrants.iom.int/",
@@ -1916,7 +1917,7 @@
     "wbl": {
       "ok": true,
       "stale": false,
-      "lastOk": "2026-12-06T11:47:50.938Z",
+      "lastOk": "2026-12-07T13:12:13.151Z",
       "license": "CC BY 4.0",
       "credit": "World Bank, Women, Business and the Law (SG.LAW.INDX), processed by Our World in Data; reforms, setbacks and daily ration computed by IN/UTERO",
       "url": "https://wbl.worldbank.org/",
@@ -2448,7 +2449,7 @@
     "network": {
       "ok": true,
       "stale": false,
-      "lastOk": "2026-12-06T11:47:50.938Z",
+      "lastOk": "2026-12-07T13:12:13.151Z",
       "license": "CC BY-NC 4.0",
       "credit": "Cloudflare Radar (internet outages and DDoS attack data)",
       "url": "https://radar.cloudflare.com/",
@@ -2464,13 +2465,13 @@
           "layer": "layer3",
           "code": "US",
           "place": "United States",
-          "share": 42.358942
+          "share": 73.233632
         },
         "topL7": {
           "layer": "layer7",
           "code": "US",
           "place": "United States",
-          "share": 57.375482
+          "share": 57.677106
         },
         "attackErrors": []
       },
@@ -2510,140 +2511,140 @@
           "layer": "layer3",
           "code": "US",
           "place": "United States",
-          "share": 42.358942
-        },
-        {
-          "type": "attack",
-          "layer": "layer3",
-          "code": "HK",
-          "place": "Hong Kong",
-          "share": 25.58019
+          "share": 73.233632
         },
         {
           "type": "attack",
           "layer": "layer3",
           "code": "IN",
           "place": "India",
-          "share": 18.949549
+          "share": 11.865001
         },
         {
           "type": "attack",
           "layer": "layer3",
-          "code": "KR",
-          "place": "Korea, South",
-          "share": 5.511454
+          "code": "HK",
+          "place": "Hong Kong",
+          "share": 10.502279
         },
         {
           "type": "attack",
           "layer": "layer3",
           "code": "BR",
           "place": "Brazil",
-          "share": 2.418218
+          "share": 2.420465
         },
         {
           "type": "attack",
           "layer": "layer3",
-          "code": "AM",
-          "place": "Armenia",
-          "share": 1.718794
+          "code": "CY",
+          "place": "Cyprus",
+          "share": 0.835722
         },
         {
           "type": "attack",
           "layer": "layer3",
-          "code": "DE",
-          "place": "Germany",
-          "share": 1.410042
+          "code": "CA",
+          "place": "Canada",
+          "share": 0.829047
         },
         {
           "type": "attack",
           "layer": "layer3",
-          "code": "VG",
-          "place": "Virgin Islands, British",
-          "share": 0.847547
+          "code": "CN",
+          "place": "China",
+          "share": 0.270937
         },
         {
           "type": "attack",
           "layer": "layer3",
           "code": "TW",
           "place": "Taiwan",
-          "share": 0.525826
+          "share": 0.020163
         },
         {
           "type": "attack",
           "layer": "layer3",
-          "code": "AE",
-          "place": "United Arab Emirates",
-          "share": 0.244289
+          "code": "BG",
+          "place": "Bulgaria",
+          "share": 0.008712
+        },
+        {
+          "type": "attack",
+          "layer": "layer3",
+          "code": "PH",
+          "place": "Philippines",
+          "share": 0.003934
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "US",
           "place": "United States",
-          "share": 57.375482
+          "share": 57.677106
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "CA",
           "place": "Canada",
-          "share": 5.288567
-        },
-        {
-          "type": "attack",
-          "layer": "layer7",
-          "code": "GB",
-          "place": "United Kingdom",
-          "share": 4.670101
+          "share": 6.693224
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "IL",
           "place": "Israel",
-          "share": 3.662692
+          "share": 3.84779
+        },
+        {
+          "type": "attack",
+          "layer": "layer7",
+          "code": "GB",
+          "place": "United Kingdom",
+          "share": 3.370658
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "MY",
           "place": "Malaysia",
-          "share": 3.013323
-        },
-        {
-          "type": "attack",
-          "layer": "layer7",
-          "code": "CY",
-          "place": "Cyprus",
-          "share": 2.595467
-        },
-        {
-          "type": "attack",
-          "layer": "layer7",
-          "code": "CN",
-          "place": "China",
-          "share": 1.966437
+          "share": 2.855605
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "DE",
           "place": "Germany",
-          "share": 1.957873
+          "share": 2.157475
+        },
+        {
+          "type": "attack",
+          "layer": "layer7",
+          "code": "CN",
+          "place": "China",
+          "share": 2.027822
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "FR",
           "place": "France",
-          "share": 1.751223
+          "share": 1.634594
+        },
+        {
+          "type": "attack",
+          "layer": "layer7",
+          "code": "CY",
+          "place": "Cyprus",
+          "share": 1.633127
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "AU",
           "place": "Australia",
-          "share": 1.121695
+          "share": 1.292604
         }
       ]
     }
@@ -2651,32 +2652,45 @@
   "events": [
     {
       "source": "heat",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
+      "place": "Riyadh",
+      "value": 7,
+      "unit": "C above 1991-2020 mean"
+    },
+    {
+      "source": "heat",
+      "date": "2026-12-06",
+      "place": "Tokyo",
+      "value": 7.4,
+      "unit": "C above 1991-2020 mean"
+    },
+    {
+      "source": "heat",
+      "date": "2026-12-06",
       "place": "Jakarta",
+      "value": 5.5,
+      "unit": "C above 1991-2020 mean"
+    },
+    {
+      "source": "heat",
+      "date": "2026-12-07",
+      "place": "Sydney",
+      "value": 5.5,
+      "unit": "C above 1991-2020 mean"
+    },
+    {
+      "source": "heat",
+      "date": "2026-12-06",
+      "place": "New York",
       "value": 5,
       "unit": "C above 1991-2020 mean"
     },
     {
       "source": "heat",
-      "date": "2026-12-05",
-      "place": "New York",
-      "value": 12.1,
-      "unit": "C above 1991-2020 mean"
-    },
-    {
-      "source": "heat",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "place": "Lima",
-      "value": 5.8,
+      "value": 6.4,
       "unit": "C above 1991-2020 mean"
-    },
-    {
-      "source": "disasters",
-      "eventId": "DR-1023877",
-      "date": "2026-12-04",
-      "place": "Aruba, Brazil, Colombia, Costa Rica, French Guiana, Guyana, Panama, Suriname, Venezuela",
-      "value": "orange",
-      "unit": "drought — Medium impact for agricultural drought in 1683760 km2"
     }
   ],
   "dose": [
