@@ -358,4 +358,25 @@ for (const [key, s] of Object.entries(SOURCES)) {
 
 const out = { generated: now.toISOString(), gestation, sources, events, dose };
 writeFileSync(OUT, JSON.stringify(out, null, 2) + "\n");
+
+// --- REGISTRO (ledger): i fatti di ogni giorno, per rifare la gestazione identica dagli stessi dati ---
+// una voce per data di run (UTC); un nuovo run nello stesso giorno la sostituisce
+// solo fatti compatti: la traduzione in danno e grazia la fa il front, cosi si puo affinare senza riscrivere la storia
+// il front applica la voce del giorno X durante il giorno X+1: il mondo impiega un giorno ad attraversare il vetro
+const LEDGER = "data/ledger.json";
+const ledger = existsSync(LEDGER) ? JSON.parse(readFileSync(LEDGER, "utf8")) : { v: 1, day0: "2026-12-26", days: {} };
+const okM = (k) => (sources[k] && sources[k].ok ? sources[k].metrics : null);
+const ev = (k) => events.filter((e) => e.source === k);
+const entry = { stale: Object.keys(sources).filter((k) => !sources[k].ok) };
+const mC = okM("co2");
+if (mC) entry.co2 = [mC.ppm, mC.yoyDelta, mC.abovePreindustrial, mC.ppm >= mC.record ? 1 : 0];
+const mH = okM("heat");
+if (mH) entry.heat = { mean: mH.meanAnomaly, hot: mH.hotShare, ev: ev("heat").map((e) => [e.place, e.value]) };
+if (okM("disasters")) entry.dis = ev("disasters").map((e) => [e.eventId, e.value, (e.unit || "").split(" ")[0]]);
+const mN = okM("network");
+if (mN) entry.net = { gov: mN.governmentDirected || 0, ev: ev("network").map((e) => [e.eventId, e.value]) };
+entry.dose = dose.map((d) => [d.source, d.organ, d.flow, d.year, d.total, d.perDay]);
+ledger.days[new Date(today).toISOString().slice(0, 10)] = entry;
+mkdirSync("data", { recursive: true });
+writeFileSync(LEDGER, JSON.stringify(ledger) + "\n");
 console.log(JSON.stringify({ gestation, ...Object.fromEntries(Object.entries(sources).map(([k, v]) => [k, v.ok ? v.metrics : v.error])), events: events.length, dose: dose.length }));
