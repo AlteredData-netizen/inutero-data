@@ -346,14 +346,15 @@ async function ema() {
   const list = all.filter((m) => norm(m.category) === "human").map((m) => ({
     id: String(m.ema_product_number || ""), name: String(m.name_of_medicine || ""), status: norm(m.medicine_status),
     area: String(m.therapeutic_area_mesh || "").split(";").map((s) => s.trim()).filter(Boolean).join(";"),
-    subs: [...new Set([norm(m.active_substance), norm(m.international_non_proprietary_name_common_name)].filter(Boolean))],
+    subs: [m.active_substance, m.international_non_proprietary_name_common_name].map((s) => norm(s).split(/\s*[\/,;+]\s*|\s+and\s+/).filter(Boolean)).filter((p) => p.length),
     copy: yes(m.generic) || yes(m.biosimilar), date: iso(m.marketing_authorisation_date)
   })).filter((m) => m.id && m.date);
   if (!list.length) throw new Error("nessuna data di autorizzazione");
+  // una combinazione conta solo se porta almeno una sostanza mai vista
   // prima autorizzazione di ogni sostanza, qualunque sia oggi lo stato di quel medicinale
   list.sort((a, b) => (a.date + a.id < b.date + b.id ? -1 : 1));
   const seen = new Set();
-  for (const m of list) { m.first = !m.copy && m.subs.length > 0 && !m.subs.some((s) => seen.has(s)); m.subs.forEach((s) => seen.add(s)); }
+  for (const m of list) { m.first = !m.copy && m.subs.length > 0 && m.subs.every((p) => p.some((s) => !seen.has(s))); m.subs.flat().forEach((s) => seen.add(s)); }
   const cures = list.filter((m) => m.first && m.status === "authorised");
   const from = new Date(today - 45 * 86400000).toISOString().slice(0, 10), year = String(now.getUTCFullYear());
   const fresh = cures.filter((m) => m.date >= from);
@@ -371,7 +372,7 @@ const SOURCES = {
   disasters: { fn: disasters, license: "CC BY 4.0", credit: "Global Disaster Alert and Coordination System, GDACS (European Union / UN OCHA)", url: "https://www.gdacs.org/" },
   migrants: { fn: migrants, license: "CC BY 4.0", credit: "IOM's Missing Migrants Project (SDG 10.7.3), processed by Our World in Data; daily ration computed by IN/UTERO", url: "https://missingmigrants.iom.int/" },
   wbl: { fn: wbl, license: "CC BY 4.0", credit: "World Bank, Women, Business and the Law (SG.LAW.INDX), processed by Our World in Data; reforms, setbacks and daily ration computed by IN/UTERO", url: "https://wbl.worldbank.org/" },
-  ema: { fn: ema, license: "Reuse allowed with source acknowledged (EMA legal notice)", credit: "European Medicines Agency (EMA), medicines data; first authorisations of a substance selected by IN/UTERO", url: "https://www.ema.europa.eu/en/medicines/download-medicine-data" },
+  ema: { fn: ema, license: "Reuse allowed with source acknowledged (EMA legal notice)", credit: "European Medicines Agency (EMA), medicines data; first authorisations of a substance selected by IN/UTERO", url: "https://www.ema.europa.eu/en/about-us/about-website/download-website-data-json-data-format" },
   network: { fn: network, license: "CC BY-NC 4.0", credit: "Cloudflare Radar (internet outages and DDoS attack data)", url: "https://radar.cloudflare.com/" }
 };
 
