@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T10:43:44.570Z",
+  "generated": "2026-12-31T12:13:36.164Z",
   "gestation": {
     "day0": "2026-12-26",
     "day": 5,
@@ -10,7 +10,7 @@
     "heat": {
       "ok": true,
       "stale": false,
-      "lastOk": "2026-12-31T10:43:44.570Z",
+      "lastOk": "2026-12-31T12:13:36.164Z",
       "license": "CC BY 4.0",
       "credit": "Weather data by Open-Meteo.com (ERA5 baseline 1991-2020; anomalies computed by IN/UTERO)",
       "url": "https://open-meteo.com/",
@@ -292,23 +292,23 @@
     "disasters": {
       "ok": true,
       "stale": false,
-      "lastOk": "2026-12-31T10:43:44.570Z",
+      "lastOk": "2026-12-31T12:13:36.164Z",
       "license": "CC BY 4.0",
       "credit": "Global Disaster Alert and Coordination System, GDACS (European Union / UN OCHA)",
       "url": "https://www.gdacs.org/",
       "metrics": {
-        "total": 103,
-        "green": 99,
+        "total": 106,
+        "green": 102,
         "orange": 4,
         "red": 0,
         "byType": {
-          "earthquake": 26,
+          "earthquake": 27,
           "flood": 6,
           "drought": 13,
-          "wildfire": 58
+          "wildfire": 60
         },
         "capped": [],
-        "alertScore": 107
+        "alertScore": 110
       },
       "points": [
         {
@@ -418,6 +418,18 @@
           "from": "2026-12-31",
           "to": "2026-12-31",
           "severity": "Magnitude 4.7M, Depth:10km"
+        },
+        {
+          "id": "EQ-1585355",
+          "type": "earthquake",
+          "alert": "green",
+          "score": 1,
+          "place": "Indonesia",
+          "lat": -2.2,
+          "lon": 138.1,
+          "from": "2026-12-31",
+          "to": "2026-12-31",
+          "severity": "Magnitude 5.1M, Depth:25.572km"
         },
         {
           "id": "WF-1034812",
@@ -573,7 +585,7 @@
           "lon": 132.5,
           "from": "2026-12-29",
           "to": "2026-12-31",
-          "severity": "Green impact for forestfire in 5194 ha"
+          "severity": "Green impact for forestfire in 5405 ha"
         },
         {
           "id": "WF-1034804",
@@ -585,7 +597,7 @@
           "lon": 131.5,
           "from": "2026-12-29",
           "to": "2026-12-31",
-          "severity": "Green impact for forestfire in 5143 ha"
+          "severity": "Green impact for forestfire in 5455 ha"
         },
         {
           "id": "WF-1034796",
@@ -597,7 +609,7 @@
           "lon": 134.2,
           "from": "2026-12-29",
           "to": "2026-12-31",
-          "severity": "Green impact for forestfire in 7214 ha"
+          "severity": "Green impact for forestfire in 8209 ha"
         },
         {
           "id": "EQ-1584902",
@@ -744,6 +756,18 @@
           "severity": "Green impact for forestfire in 5206 ha"
         },
         {
+          "id": "WF-1034815",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Australia",
+          "lat": -23.3,
+          "lon": 131.9,
+          "from": "2026-12-28",
+          "to": "2026-12-31",
+          "severity": "Green impact for forestfire in 5545 ha"
+        },
+        {
           "id": "WF-1034811",
           "type": "wildfire",
           "alert": "green",
@@ -825,7 +849,7 @@
           "lon": 134.4,
           "from": "2026-12-27",
           "to": "2026-12-31",
-          "severity": "Green impact for forestfire in 6360 ha"
+          "severity": "Green impact for forestfire in 6427 ha"
         },
         {
           "id": "WF-1034786",
@@ -1248,16 +1272,16 @@
           "severity": "Green impact for forestfire in 5241 ha"
         },
         {
-          "id": "WF-1034783",
+          "id": "WF-1034816",
           "type": "wildfire",
           "alert": "green",
           "score": 1,
           "place": "Brazil",
-          "lat": -1.6,
-          "lon": -52.6,
+          "lat": -1.8,
+          "lon": -53.1,
           "from": "2026-12-21",
-          "to": "2026-12-30",
-          "severity": "Green impact for forestfire in 6400 ha"
+          "to": "2026-12-31",
+          "severity": "Green impact for forestfire in 6126 ha"
         },
         {
           "id": "WF-1034808",
@@ -1270,6 +1294,18 @@
           "from": "2026-12-21",
           "to": "2026-12-31",
           "severity": "Green impact for forestfire in 5851 ha"
+        },
+        {
+          "id": "WF-1034783",
+          "type": "wildfire",
+          "alert": "green",
+          "score": 1,
+          "place": "Brazil",
+          "lat": -1.6,
+          "lon": -52.6,
+          "from": "2026-12-21",
+          "to": "2026-12-31",
+          "severity": "Green impact for forestfire in 6470 ha"
         },
         {
           "id": "WF-1034724",
@@ -1552,7 +1588,7 @@
     "migrants": {
       "ok": true,
       "stale": false,
-      "lastOk": "2026-12-31T10:43:44.570Z",
+      "lastOk": "2026-12-31T12:13:36.164Z",
       "license": "CC BY 4.0",
       "credit": "IOM's Missing Migrants Project (SDG 10.7.3), processed by Our World in Data; daily ration computed by IN/UTERO",
       "url": "https://missingmigrants.iom.int/",
@@ -1680,7 +1716,7 @@
     "wbl": {
       "ok": true,
       "stale": false,
-      "lastOk": "2026-12-31T10:43:44.570Z",
+      "lastOk": "2026-12-31T12:13:36.164Z",
       "license": "CC BY 4.0",
       "credit": "World Bank, Women, Business and the Law (SG.LAW.INDX), processed by Our World in Data; reforms, setbacks and daily ration computed by IN/UTERO",
       "url": "https://wbl.worldbank.org/",
@@ -2212,7 +2248,7 @@
     "network": {
       "ok": true,
       "stale": false,
-      "lastOk": "2026-12-31T10:43:44.570Z",
+      "lastOk": "2026-12-31T12:13:36.164Z",
       "license": "CC BY-NC 4.0",
       "credit": "Cloudflare Radar (internet outages and DDoS attack data)",
       "url": "https://radar.cloudflare.com/",
@@ -2225,13 +2261,13 @@
           "layer": "layer3",
           "code": "US",
           "place": "United States",
-          "share": 51.055193
+          "share": 52.703506
         },
         "topL7": {
           "layer": "layer7",
           "code": "US",
           "place": "United States",
-          "share": 58.556435
+          "share": 58.408391
         },
         "attackErrors": []
       },
@@ -2241,140 +2277,140 @@
           "layer": "layer3",
           "code": "US",
           "place": "United States",
-          "share": 51.055193
+          "share": 52.703506
         },
         {
           "type": "attack",
           "layer": "layer3",
           "code": "HK",
           "place": "Hong Kong",
-          "share": 44.797223
+          "share": 45.772011
         },
         {
           "type": "attack",
           "layer": "layer3",
           "code": "TW",
           "place": "Taiwan",
-          "share": 3.572836
+          "share": 0.817858
         },
         {
           "type": "attack",
           "layer": "layer3",
           "code": "IN",
           "place": "India",
-          "share": 0.321717
+          "share": 0.463559
         },
         {
           "type": "attack",
           "layer": "layer3",
           "code": "BR",
           "place": "Brazil",
-          "share": 0.210298
+          "share": 0.198397
         },
         {
           "type": "attack",
           "layer": "layer3",
           "code": "CN",
           "place": "China",
-          "share": 0.02628
+          "share": 0.026525
         },
         {
           "type": "attack",
           "layer": "layer3",
           "code": "CA",
           "place": "Canada",
-          "share": 0.013878
+          "share": 0.014199
         },
         {
           "type": "attack",
           "layer": "layer3",
           "code": "FI",
           "place": "Finland",
-          "share": 0.001431
+          "share": 0.001777
+        },
+        {
+          "type": "attack",
+          "layer": "layer3",
+          "code": "NG",
+          "place": "Nigeria",
+          "share": 0.001034
         },
         {
           "type": "attack",
           "layer": "layer3",
           "code": "GT",
           "place": "Guatemala",
-          "share": 0.000285
-        },
-        {
-          "type": "attack",
-          "layer": "layer3",
-          "code": "NO",
-          "place": "Norway",
-          "share": 0.000113
+          "share": 0.000302
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "US",
           "place": "United States",
-          "share": 58.556435
+          "share": 58.408391
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "CA",
           "place": "Canada",
-          "share": 7.023943
+          "share": 6.949632
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "CY",
           "place": "Cyprus",
-          "share": 2.985619
+          "share": 2.926605
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "MY",
           "place": "Malaysia",
-          "share": 2.656107
+          "share": 2.724824
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "GB",
           "place": "United Kingdom",
-          "share": 2.578645
+          "share": 2.574793
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "CN",
           "place": "China",
-          "share": 1.945626
+          "share": 1.902974
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "DE",
           "place": "Germany",
-          "share": 1.707318
+          "share": 1.698917
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "FR",
           "place": "France",
-          "share": 1.347091
+          "share": 1.330207
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "AU",
           "place": "Australia",
-          "share": 1.26706
+          "share": 1.265467
         },
         {
           "type": "attack",
           "layer": "layer7",
           "code": "IL",
           "place": "Israel",
-          "share": 1.238598
+          "share": 1.250512
         }
       ]
     }
