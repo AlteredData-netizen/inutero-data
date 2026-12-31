@@ -137,10 +137,12 @@ async function co2() {
 const HAZARD = { EQ: "earthquake", TC: "cyclone", FL: "flood", VO: "volcano", DR: "drought", WF: "wildfire", TS: "tsunami" };
 async function disasters() {
   const ymd = (t) => new Date(t).toISOString().slice(0, 10);
-  const from = ymd(today - 2 * 86400000), to = ymd(today + 86400000);
+  const to = ymd(today + 86400000);
   // una chiamata per tipo: la ricerca GDACS restituisce al massimo 100 eventi, gli incendi riempirebbero tutto
   const feats = [], capped = [];
   for (const code of Object.keys(HAZARD)) {
+    // la siccita viene aggiornata piu tardi delle altre: con 2 giorni il giro di notte la perde
+    const from = ymd(today - (code === "DR" ? 7 : 2) * 86400000);
     // se un tipo non ha eventi GDACS risponde vuoto: vale come zero, non come errore
     const txt = (await getText(`https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=${code}&fromdate=${from}&todate=${to}&alertlevel=green;orange;red`)).trim();
     const j = txt ? JSON.parse(txt) : {};
@@ -376,7 +378,12 @@ if (okM("disasters")) entry.dis = ev("disasters").map((e) => [e.eventId, e.value
 const mN = okM("network");
 if (mN) entry.net = { gov: mN.governmentDirected || 0, ev: ev("network").map((e) => [e.eventId, e.value]) };
 entry.dose = dose.map((d) => [d.source, d.organ, d.flow, d.year, d.total, d.perDay]);
-ledger.days[new Date(today).toISOString().slice(0, 10)] = entry;
+// se una fonte fallisce nel secondo giro del giorno, resta il fatto buono del primo
+const dayKey = new Date(today).toISOString().slice(0, 10), before = ledger.days[dayKey] || {};
+for (const [f, src] of [["co2", "co2"], ["heat", "heat"], ["dis", "disasters"], ["net", "network"]]) {
+  if (!(f in entry) && f in before) { entry[f] = before[f]; entry.stale = entry.stale.filter((k) => k !== src); }
+}
+ledger.days[dayKey] = entry;
 mkdirSync("data", { recursive: true });
 writeFileSync(LEDGER, JSON.stringify(ledger) + "\n");
 console.log(JSON.stringify({ gestation, ...Object.fromEntries(Object.entries(sources).map(([k, v]) => [k, v.ok ? v.metrics : v.error])), events: events.length, dose: dose.length }));

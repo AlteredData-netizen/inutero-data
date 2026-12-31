@@ -17,7 +17,7 @@ I dati sono reali e verificabili; la forma del danno è una traduzione artistica
 ## File
 - `scripts/feed.mjs` — job giornaliero. Registro `SOURCES`: ogni fonte fallisce da sola e può dare `metrics`, `points`, `events`, `dose`. `getJSON`/`getText`/`cfGet` riprovano e aspettano 65 s su un 429; `cfGet` toglie il token dai messaggi d'errore.
 - `inutero-data.json` — uscita del giorno: `generated`, `gestation`, `sources` (ok, stale, lastOk, license, credit, url, metrics, points, error), `events`, `dose` (source, organ, flow, year, total, perDay, unit).
-- `data/ledger.json` — registro storico: una voce per data di run (UTC), solo fatti compatti (stale, co2, heat, dis, net, dose), circa 400 byte al giorno, nessun dato personale. Un secondo run nello stesso giorno sostituisce la voce. La traduzione in danno e grazia la fa il front (traduzione versionata, costante `TV`), così si affina senza riscrivere la storia.
+- `data/ledger.json` — registro storico: una voce per data di run (UTC), solo fatti compatti (stale, co2, heat, dis, net, dose), circa 400 byte al giorno, nessun dato personale. Un secondo run nello stesso giorno aggiorna la voce, ma se una fonte fallisce resta il fatto buono del primo. Le siccità GDACS si cercano su 7 giorni, gli altri disastri su 2. La traduzione in danno e grazia la fa il front (traduzione versionata, costante `TV`), così si affina senza riscrivere la storia.
 - `data/baseline-heat.json` — medie 1991–2020 delle 22 città sentinella.
 - `scripts/check-secrets.mjs` — anti-chiavi (stampa solo file e riga, mai la chiave).
 - `.github/workflows/daily-feed.yml` — cron `17 3 * * *` + `workflow_dispatch`; fa `git add inutero-data.json data/`, controlla le chiavi, commit "feed AAAA-MM-GG" solo se c'è una differenza.
