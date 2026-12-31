@@ -2245,6 +2245,819 @@
         }
       ]
     },
+    "war": {
+      "ok": true,
+      "stale": false,
+      "lastOk": "2026-12-31T13:36:59.886Z",
+      "license": "CC BY 4.0",
+      "credit": "Uppsala Conflict Data Program (UCDP), Candidate Events Dataset (Hegre, Croicu, Eck & Hogbladh 2020); daily totals computed by IN/UTERO",
+      "url": "https://ucdp.uu.se/downloads/",
+      "metrics": {
+        "month": "2026-11",
+        "version": "26.0.11",
+        "deaths": 10632,
+        "civilians": 2142,
+        "countries": 48,
+        "today": [
+          "2026-11-01",
+          341,
+          40,
+          21,
+          [
+            [
+              "Ukraine",
+              146
+            ],
+            [
+              "Ethiopia",
+              54
+            ],
+            [
+              "Pakistan",
+              30
+            ],
+            [
+              "Yemen",
+              25
+            ],
+            [
+              "Myanmar",
+              14
+            ],
+            [
+              "Nigeria",
+              14
+            ],
+            [
+              "Mexico",
+              13
+            ],
+            [
+              "Colombia",
+              12
+            ]
+          ],
+          10632,
+          15027
+        ]
+      },
+      "points": [
+        {
+          "place": "Ukraine",
+          "value": 4696
+        },
+        {
+          "place": "Yemen",
+          "value": 852
+        },
+        {
+          "place": "Pakistan",
+          "value": 675
+        },
+        {
+          "place": "Nigeria",
+          "value": 587
+        },
+        {
+          "place": "Sudan",
+          "value": 444
+        },
+        {
+          "place": "DR Congo",
+          "value": 419
+        },
+        {
+          "place": "Somalia",
+          "value": 380
+        },
+        {
+          "place": "Ethiopia",
+          "value": 378
+        },
+        {
+          "place": "Colombia",
+          "value": 316
+        },
+        {
+          "place": "Myanmar",
+          "value": 196
+        },
+        {
+          "place": "Haiti",
+          "value": 194
+        },
+        {
+          "place": "Mexico",
+          "value": 187
+        },
+        {
+          "place": "Mali",
+          "value": 171
+        },
+        {
+          "place": "Israel",
+          "value": 163
+        },
+        {
+          "place": "Niger",
+          "value": 155
+        },
+        {
+          "place": "Burkina Faso",
+          "value": 128
+        },
+        {
+          "place": "Syria",
+          "value": 94
+        },
+        {
+          "place": "Mozambique",
+          "value": 85
+        },
+        {
+          "place": "South Africa",
+          "value": 72
+        },
+        {
+          "place": "Ecuador",
+          "value": 66
+        },
+        {
+          "place": "Saudi Arabia",
+          "value": 64
+        },
+        {
+          "place": "South Sudan",
+          "value": 49
+        },
+        {
+          "place": "Russia",
+          "value": 35
+        },
+        {
+          "place": "Brazil",
+          "value": 28
+        },
+        {
+          "place": "Kenya",
+          "value": 26
+        },
+        {
+          "place": "Cameroon",
+          "value": 25
+        },
+        {
+          "place": "Chad",
+          "value": 25
+        },
+        {
+          "place": "Central African Republic",
+          "value": 18
+        },
+        {
+          "place": "Bangladesh",
+          "value": 14
+        },
+        {
+          "place": "India",
+          "value": 13
+        },
+        {
+          "place": "Honduras",
+          "value": 12
+        },
+        {
+          "place": "Iran",
+          "value": 11
+        },
+        {
+          "place": "Afghanistan",
+          "value": 8
+        },
+        {
+          "place": "Eritrea",
+          "value": 6
+        },
+        {
+          "place": "Lebanon",
+          "value": 6
+        },
+        {
+          "place": "Papua New Guinea",
+          "value": 6
+        },
+        {
+          "place": "Venezuela",
+          "value": 6
+        },
+        {
+          "place": "Ghana",
+          "value": 4
+        },
+        {
+          "place": "Iraq",
+          "value": 4
+        },
+        {
+          "place": "Libya",
+          "value": 3
+        },
+        {
+          "place": "Philippines",
+          "value": 3
+        },
+        {
+          "place": "Indonesia",
+          "value": 2
+        },
+        {
+          "place": "Kuwait",
+          "value": 2
+        },
+        {
+          "place": "Burundi",
+          "value": 1
+        },
+        {
+          "place": "Jordan",
+          "value": 1
+        },
+        {
+          "place": "Oman",
+          "value": 1
+        },
+        {
+          "place": "Thailand",
+          "value": 1
+        },
+        {
+          "place": "Uganda",
+          "value": 1
+        }
+      ]
+    },
+    "raids": {
+      "ok": true,
+      "stale": false,
+      "lastOk": "2026-12-31T13:36:59.886Z",
+      "license": "Free use with citation (GDELT terms of use)",
+      "credit": "The GDELT Project (gdeltproject.org), event database 1.0; machine-read press, filtered by IN/UTERO",
+      "url": "https://www.gdeltproject.org/",
+      "metrics": {
+        "daysRead": 6,
+        "reported": 1
+      },
+      "points": [
+        {
+          "id": "RAID-2026-12-28-USA>CUB",
+          "by": "United States",
+          "on": "Cuba",
+          "sources": 62
+        }
+      ]
+    },
+    "world": {
+      "ok": true,
+      "stale": false,
+      "lastOk": "2026-12-31T13:36:59.886Z",
+      "license": "CC BY 4.0",
+      "credit": "World Bank, World Development Indicators (UNICEF, WHO, FAO, UNHCR and World Bank estimates); shares computed by IN/UTERO",
+      "url": "https://data.worldbank.org/",
+      "metrics": {
+        "facts": [
+          [
+            "child",
+            2024,
+            4857797,
+            4985215
+          ],
+          [
+            "stunted",
+            2024,
+            23.2,
+            22.91
+          ],
+          [
+            "hungry",
+            2024,
+            8.1,
+            8.5
+          ],
+          [
+            "poor",
+            2024,
+            10.1,
+            10.5
+          ],
+          [
+            "fled",
+            2025,
+            1.43,
+            1.51
+          ],
+          [
+            "novax",
+            2024,
+            15.22,
+            15.51
+          ],
+          [
+            "water",
+            2024,
+            26.33,
+            28.01
+          ]
+        ],
+        "failed": []
+      },
+      "points": [
+        {
+          "indicator": "SH.DTH.MORT",
+          "key": "child",
+          "year": 2024,
+          "value": 4857797,
+          "before": 4985215
+        },
+        {
+          "indicator": "SH.STA.STNT.ME.ZS",
+          "key": "stunted",
+          "year": 2024,
+          "value": 23.2,
+          "before": 22.91
+        },
+        {
+          "indicator": "SN.ITK.DEFC.ZS",
+          "key": "hungry",
+          "year": 2024,
+          "value": 8.1,
+          "before": 8.5
+        },
+        {
+          "indicator": "SI.POV.DDAY",
+          "key": "poor",
+          "year": 2024,
+          "value": 10.1,
+          "before": 10.5
+        },
+        {
+          "indicator": "SM.POP.FDIP",
+          "key": "fled",
+          "year": 2025,
+          "value": 1.43,
+          "before": 1.51
+        },
+        {
+          "indicator": "SH.IMM.IDPT",
+          "key": "novax",
+          "year": 2024,
+          "value": 15.22,
+          "before": 15.51
+        },
+        {
+          "indicator": "SH.H2O.SMDW.ZS",
+          "key": "water",
+          "year": 2024,
+          "value": 26.33,
+          "before": 28.01
+        }
+      ]
+    },
+    "air": {
+      "ok": true,
+      "stale": false,
+      "lastOk": "2026-12-31T13:36:59.886Z",
+      "license": "CC BY 4.0",
+      "credit": "Air quality by Open-Meteo.com, generated using Copernicus Atmosphere Monitoring Service (CAMS) information 2026",
+      "url": "https://open-meteo.com/en/docs/air-quality-api",
+      "metrics": {
+        "date": "2026-12-30",
+        "meanPm25": 53.5,
+        "aboveGuideline": 17,
+        "aboveInterim1": 4,
+        "cities": 22
+      },
+      "points": [
+        {
+          "name": "Delhi",
+          "date": "2026-12-30",
+          "pm25": 63.6
+        },
+        {
+          "name": "Karachi",
+          "date": "2026-12-30",
+          "pm25": 23.2
+        },
+        {
+          "name": "Dhaka",
+          "date": "2026-12-30",
+          "pm25": 97.9
+        },
+        {
+          "name": "Riyadh",
+          "date": "2026-12-30",
+          "pm25": 282.2
+        },
+        {
+          "name": "Tehran",
+          "date": "2026-12-30",
+          "pm25": 79.8
+        },
+        {
+          "name": "Cairo",
+          "date": "2026-12-30",
+          "pm25": 49
+        },
+        {
+          "name": "Lagos",
+          "date": "2026-12-30",
+          "pm25": 28.5
+        },
+        {
+          "name": "Kinshasa",
+          "date": "2026-12-30",
+          "pm25": 21.7
+        },
+        {
+          "name": "Johannesburg",
+          "date": "2026-12-30",
+          "pm25": 27.7
+        },
+        {
+          "name": "Madrid",
+          "date": "2026-12-30",
+          "pm25": 27.8
+        },
+        {
+          "name": "Rome",
+          "date": "2026-12-30",
+          "pm25": 19.3
+        },
+        {
+          "name": "Moscow",
+          "date": "2026-12-30",
+          "pm25": 37.2
+        },
+        {
+          "name": "Beijing",
+          "date": "2026-12-30",
+          "pm25": 212.2
+        },
+        {
+          "name": "Tokyo",
+          "date": "2026-12-30",
+          "pm25": 33.7
+        },
+        {
+          "name": "Manila",
+          "date": "2026-12-30",
+          "pm25": 12.7
+        },
+        {
+          "name": "Jakarta",
+          "date": "2026-12-30",
+          "pm25": 55.8
+        },
+        {
+          "name": "Sydney",
+          "date": "2026-12-30",
+          "pm25": 14
+        },
+        {
+          "name": "Phoenix",
+          "date": "2026-12-30",
+          "pm25": 14.9
+        },
+        {
+          "name": "New York",
+          "date": "2026-12-30",
+          "pm25": 8.3
+        },
+        {
+          "name": "Mexico City",
+          "date": "2026-12-30",
+          "pm25": 26.2
+        },
+        {
+          "name": "Lima",
+          "date": "2026-12-30",
+          "pm25": 12.3
+        },
+        {
+          "name": "Sao Paulo",
+          "date": "2026-12-30",
+          "pm25": 29.4
+        }
+      ]
+    },
+    "famine": {
+      "ok": true,
+      "stale": false,
+      "lastOk": "2026-12-31T13:36:59.886Z",
+      "license": "CC0 (Public Domain / No restrictions)",
+      "credit": "Integrated Food Security Phase Classification (IPC), via the Humanitarian Data Exchange (HDX)",
+      "url": "https://data.humdata.org/dataset/global-acute-food-insecurity-country-data",
+      "metrics": {
+        "modified": "2026-12-22",
+        "license": "Public Domain / No restrictions (CC0)",
+        "countries": 2,
+        "people": 223459,
+        "valid": 25
+      },
+      "points": [
+        {
+          "id": "IPC-SSD-2026-10-01",
+          "place": "South Sudan",
+          "people": 152035,
+          "from": "2026-12-01",
+          "to": "2027-03-31"
+        },
+        {
+          "id": "IPC-SDN-2026-01-01",
+          "place": "Sudan",
+          "people": 71424,
+          "from": "2026-10-01",
+          "to": "2027-01-31"
+        }
+      ]
+    },
+    "aid": {
+      "ok": true,
+      "stale": false,
+      "lastOk": "2026-12-31T13:36:59.886Z",
+      "license": "CC BY 3.0 IGO",
+      "credit": "UN OCHA Financial Tracking Service (FTS), via the Humanitarian Data Exchange (HDX); share computed by IN/UTERO",
+      "url": "https://data.humdata.org/dataset/global-requirements-and-funding-data",
+      "metrics": {
+        "modified": "2026-12-30",
+        "year": 2025,
+        "plans": 46,
+        "need": 36755645894,
+        "got": 14747398392,
+        "share": 40.1,
+        "previous": {
+          "year": 2024,
+          "plans": 50,
+          "need": 39825373081,
+          "got": 21970110596,
+          "share": 55.2
+        }
+      },
+      "points": [
+        {
+          "year": 2025,
+          "plans": 46,
+          "need": 36755645894,
+          "got": 14747398392,
+          "share": 40.1
+        },
+        {
+          "year": 2024,
+          "plans": 50,
+          "need": 39825373081,
+          "got": 21970110596,
+          "share": 55.2
+        },
+        {
+          "year": 2026,
+          "plans": 37,
+          "need": 34335237123,
+          "got": 14888067285,
+          "share": 43.4
+        }
+      ]
+    },
+    "outbreaks": {
+      "ok": true,
+      "stale": false,
+      "lastOk": "2026-12-31T13:36:59.886Z",
+      "license": "WHO website terms: non-commercial use of extracts, source cited",
+      "credit": "World Health Organization, Disease Outbreak News; only disease, place and date",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news",
+      "metrics": {
+        "last": "2026-12-31",
+        "how": "news, ordine",
+        "read": 50,
+        "outbreaks": 47,
+        "new45d": 12,
+        "leftOut": [
+          "WHO’s Global Public Health Intelligence Activities – 2025",
+          "Shamonda virus in human - France",
+          "International food safety event: Infant formula and products containing arachidonic acid oil contaminated with cereulide toxin - Multi-country"
+        ]
+      },
+      "points": [
+        {
+          "id": "2026-DON639",
+          "date": "2026-12-31",
+          "disease": "Middle East respiratory syndrome (MERS)",
+          "place": "China",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON639"
+        },
+        {
+          "id": "2026-DON638",
+          "date": "2026-12-20",
+          "disease": "Middle East respiratory syndrome (MERS)",
+          "place": "China",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+        },
+        {
+          "id": "2026-DON634",
+          "date": "2026-12-19",
+          "disease": "Nipah virus infection",
+          "place": "India",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634"
+        },
+        {
+          "id": "2026-DON636",
+          "date": "2026-12-18",
+          "disease": "Ebola disease caused by Bundibugyo virus",
+          "place": "Democratic Republic of the Congo",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+        },
+        {
+          "id": "2026-DON637",
+          "date": "2026-12-18",
+          "disease": "Yellow fever",
+          "place": "WHO African Region",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637"
+        },
+        {
+          "id": "2026-DON633",
+          "date": "2026-12-18",
+          "disease": "Mpox clade Ia, Germany",
+          "place": "",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633"
+        },
+        {
+          "id": "2026-DON632",
+          "date": "2026-12-04",
+          "disease": "Ebola disease caused by Bundibugyo virus",
+          "place": "Democratic Republic of the Congo",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+        },
+        {
+          "id": "2026-DON631",
+          "date": "2026-12-03",
+          "disease": "Arboviral diseases (chikungunya, dengue, Zika)",
+          "place": "Global",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631"
+        },
+        {
+          "id": "2026-DON629",
+          "date": "2026-11-24",
+          "disease": "Influenza A(H5N1)",
+          "place": "United States of America",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629"
+        },
+        {
+          "id": "2026-DON628",
+          "date": "2026-11-23",
+          "disease": "Circulating vaccine-derived poliovirus type 1",
+          "place": "Syrian Arab Republic",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628"
+        },
+        {
+          "id": "2026-DON630",
+          "date": "2026-11-20",
+          "disease": "Ebola disease caused by Bundibugyo virus",
+          "place": "Democratic Republic of the Congo, Kenya and Nigeria",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630"
+        },
+        {
+          "id": "2026-DON627",
+          "date": "2026-11-17",
+          "disease": "Chikungunya virus disease",
+          "place": "Switzerland",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON627"
+        },
+        {
+          "id": "2026-DON626",
+          "date": "2026-11-13",
+          "disease": "Middle East respiratory syndrome (MERS)",
+          "place": "Qatar",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON626"
+        },
+        {
+          "id": "2026-DON624",
+          "date": "2026-11-06",
+          "disease": "Yellow fever",
+          "place": "WHO African Region",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON624"
+        },
+        {
+          "id": "2026-DON625",
+          "date": "2026-11-06",
+          "disease": "Ebola disease caused by Bundibugyo virus",
+          "place": "Democratic Republic of the Congo, Kenya and Nigeria",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON625"
+        },
+        {
+          "id": "2026-DON622",
+          "date": "2026-10-23",
+          "disease": "Ebola disease caused by Bundibugyo virus",
+          "place": "Democratic Republic of the Congo, Kenya and Nigeria",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON622"
+        },
+        {
+          "id": "2026-DON618",
+          "date": "2026-10-15",
+          "disease": "Middle East respiratory syndrome coronavirus",
+          "place": "Kingdom of Saudi Arabia",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/middle-east-respiratory-syndrome-coronavirus---kingdom-of-saudi-arabia"
+        },
+        {
+          "id": "2026-DON620",
+          "date": "2026-10-10",
+          "disease": "Pneumonia of undetermined etiology",
+          "place": "the Russian Federation",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON620"
+        },
+        {
+          "id": "2026-DON619",
+          "date": "2026-10-08",
+          "disease": "Ebola disease caused by Bundibugyo virus",
+          "place": "Democratic Republic of the Congo",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON619"
+        },
+        {
+          "id": "2026-DON621",
+          "date": "2026-09-25",
+          "disease": "Ebola disease caused by Bundibugyo virus",
+          "place": "Democratic Republic of the Congo",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON621"
+        },
+        {
+          "id": "2026-DON617",
+          "date": "2026-09-10",
+          "disease": "Ebola disease caused by Bundibugyo virus",
+          "place": "Democratic Republic of the Congo",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON617"
+        },
+        {
+          "id": "2026-DON616",
+          "date": "2026-08-28",
+          "disease": "Ebola disease caused by Bundibugyo virus",
+          "place": "Democratic Republic of the Congo",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON616"
+        },
+        {
+          "id": "2026-DON615",
+          "date": "2026-08-14",
+          "disease": "Ebola disease caused by Bundibugyo virus",
+          "place": "Democratic Republic of the Congo",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON615"
+        },
+        {
+          "id": "2026-DON614",
+          "date": "2026-08-01",
+          "disease": "Ebola disease caused by Bundibugyo virus",
+          "place": "Democratic Republic of the Congo",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON614"
+        },
+        {
+          "id": "2026-DON613",
+          "date": "2026-07-17",
+          "disease": "Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo & Uganda",
+          "place": "",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON613"
+        },
+        {
+          "id": "2026-DON612",
+          "date": "2026-07-03",
+          "disease": "Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo & Uganda",
+          "place": "",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON612"
+        },
+        {
+          "id": "2026-DON611",
+          "date": "2026-07-02",
+          "disease": "Hantavirus outbreak linked to cruise ship travel, Multi-locations",
+          "place": "",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON611"
+        },
+        {
+          "id": "2026-DON609",
+          "date": "2026-06-25",
+          "disease": "Nipah virus disease",
+          "place": "India",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON609"
+        },
+        {
+          "id": "2026-DON610",
+          "date": "2026-06-24",
+          "disease": "Yellow fever",
+          "place": "Global",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON610"
+        },
+        {
+          "id": "2026-DON608",
+          "date": "2026-06-19",
+          "disease": "Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo & Uganda",
+          "place": "",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON608"
+        }
+      ]
+    },
     "network": {
       "ok": true,
       "stale": false,
@@ -2468,6 +3281,126 @@
       "place": "Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
       "value": "orange",
       "unit": "drought — Medium impact for agricultural drought in 860054 km2"
+    },
+    {
+      "source": "raids",
+      "eventId": "RAID-2026-12-28-USA>CUB",
+      "date": "2026-12-28",
+      "place": "Cuba",
+      "value": "United States",
+      "unit": "air raid reported by the press, 62 sources"
+    },
+    {
+      "source": "famine",
+      "eventId": "IPC-SSD-2026-10-01",
+      "date": "2026-12-31",
+      "place": "South Sudan",
+      "value": 152035,
+      "unit": "people in food catastrophe (IPC phase 5)"
+    },
+    {
+      "source": "famine",
+      "eventId": "IPC-SDN-2026-01-01",
+      "date": "2026-12-31",
+      "place": "Sudan",
+      "value": 71424,
+      "unit": "people in food catastrophe (IPC phase 5)"
+    },
+    {
+      "source": "outbreaks",
+      "eventId": "DON-2026-DON639",
+      "date": "2026-12-31",
+      "place": "China",
+      "value": "Middle East respiratory syndrome (MERS)",
+      "unit": "disease outbreak reported by WHO"
+    },
+    {
+      "source": "outbreaks",
+      "eventId": "DON-2026-DON638",
+      "date": "2026-12-20",
+      "place": "China",
+      "value": "Middle East respiratory syndrome (MERS)",
+      "unit": "disease outbreak reported by WHO"
+    },
+    {
+      "source": "outbreaks",
+      "eventId": "DON-2026-DON634",
+      "date": "2026-12-19",
+      "place": "India",
+      "value": "Nipah virus infection",
+      "unit": "disease outbreak reported by WHO"
+    },
+    {
+      "source": "outbreaks",
+      "eventId": "DON-2026-DON636",
+      "date": "2026-12-18",
+      "place": "Democratic Republic of the Congo",
+      "value": "Ebola disease caused by Bundibugyo virus",
+      "unit": "disease outbreak reported by WHO"
+    },
+    {
+      "source": "outbreaks",
+      "eventId": "DON-2026-DON637",
+      "date": "2026-12-18",
+      "place": "WHO African Region",
+      "value": "Yellow fever",
+      "unit": "disease outbreak reported by WHO"
+    },
+    {
+      "source": "outbreaks",
+      "eventId": "DON-2026-DON633",
+      "date": "2026-12-18",
+      "place": "",
+      "value": "Mpox clade Ia, Germany",
+      "unit": "disease outbreak reported by WHO"
+    },
+    {
+      "source": "outbreaks",
+      "eventId": "DON-2026-DON632",
+      "date": "2026-12-04",
+      "place": "Democratic Republic of the Congo",
+      "value": "Ebola disease caused by Bundibugyo virus",
+      "unit": "disease outbreak reported by WHO"
+    },
+    {
+      "source": "outbreaks",
+      "eventId": "DON-2026-DON631",
+      "date": "2026-12-03",
+      "place": "Global",
+      "value": "Arboviral diseases (chikungunya, dengue, Zika)",
+      "unit": "disease outbreak reported by WHO"
+    },
+    {
+      "source": "outbreaks",
+      "eventId": "DON-2026-DON629",
+      "date": "2026-11-24",
+      "place": "United States of America",
+      "value": "Influenza A(H5N1)",
+      "unit": "disease outbreak reported by WHO"
+    },
+    {
+      "source": "outbreaks",
+      "eventId": "DON-2026-DON628",
+      "date": "2026-11-23",
+      "place": "Syrian Arab Republic",
+      "value": "Circulating vaccine-derived poliovirus type 1",
+      "unit": "disease outbreak reported by WHO"
+    },
+    {
+      "source": "outbreaks",
+      "eventId": "DON-2026-DON630",
+      "date": "2026-11-20",
+      "place": "Democratic Republic of the Congo, Kenya and Nigeria",
+      "value": "Ebola disease caused by Bundibugyo virus",
+      "unit": "disease outbreak reported by WHO"
+    },
+    {
+      "source": "outbreaks",
+      "eventId": "DON-2026-DON627",
+      "date": "2026-11-17",
+      "place": "Switzerland",
+      "value": "Chikungunya virus disease",
+      "unit": "disease outbreak reported by WHO"
     }
   ],
   "dose": [
