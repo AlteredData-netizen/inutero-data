@@ -333,6 +333,37 @@ async function network() {
   };
 }
 
+// --- FONTE: grazia — nuove cure autorizzate in Europa (European Medicines Agency, riuso libero citando la fonte) ---
+// conta solo una sostanza che entra nel registro EMA per la prima volta: niente generici, biosimilari, nuove marche
+// EMA puo pubblicare con ritardo: finestra di 45 giorni, l'id permette al front di non contare due volte
+async function ema() {
+  const j = await getJSON("https://www.ema.europa.eu/it/media/67423");
+  const all = Array.isArray(j) ? j : Object.values(j).find(Array.isArray);
+  if (!all || !all.length) throw new Error("nessun medicinale nel file");
+  const iso = (s) => (/^\d{2}\/\d{2}\/\d{4}$/.test(String(s || "")) ? s.split("/").reverse().join("-") : "");
+  const norm = (s) => String(s || "").toLowerCase().replace(/\s+/g, " ").trim();
+  const yes = (v) => norm(v) === "yes";
+  const list = all.filter((m) => norm(m.category) === "human").map((m) => ({
+    id: String(m.ema_product_number || ""), name: String(m.name_of_medicine || ""), status: norm(m.medicine_status),
+    area: String(m.therapeutic_area_mesh || "").split(";").map((s) => s.trim()).filter(Boolean).join(";"),
+    subs: [...new Set([norm(m.active_substance), norm(m.international_non_proprietary_name_common_name)].filter(Boolean))],
+    copy: yes(m.generic) || yes(m.biosimilar), date: iso(m.marketing_authorisation_date)
+  })).filter((m) => m.id && m.date);
+  if (!list.length) throw new Error("nessuna data di autorizzazione");
+  // prima autorizzazione di ogni sostanza, qualunque sia oggi lo stato di quel medicinale
+  list.sort((a, b) => (a.date + a.id < b.date + b.id ? -1 : 1));
+  const seen = new Set();
+  for (const m of list) { m.first = !m.copy && m.subs.length > 0 && !m.subs.some((s) => seen.has(s)); m.subs.forEach((s) => seen.add(s)); }
+  const cures = list.filter((m) => m.first && m.status === "authorised");
+  const from = new Date(today - 45 * 86400000).toISOString().slice(0, 10), year = String(now.getUTCFullYear());
+  const fresh = cures.filter((m) => m.date >= from);
+  return {
+    metrics: { year: Number(year), newThisYear: cures.filter((m) => m.date.startsWith(year)).length, new45d: fresh.length, last: cures.length ? cures[cures.length - 1].date : null },
+    points: cures.slice(-30).map((m) => ({ id: m.id, name: m.name, date: m.date, area: m.area })),
+    events: fresh.map((m) => ({ source: "ema", eventId: m.id, date: m.date, place: "European Union", value: m.name, unit: "new medicine authorised — " + (m.area || "area not given") }))
+  };
+}
+
 // --- registro delle fonti: ognuna fallisce da sola, mai il job intero ---
 const SOURCES = {
   heat: { fn: heat, license: "CC BY 4.0", credit: "Weather data by Open-Meteo.com (ERA5 baseline 1991-2020; anomalies computed by IN/UTERO)", url: "https://open-meteo.com/" },
@@ -340,6 +371,7 @@ const SOURCES = {
   disasters: { fn: disasters, license: "CC BY 4.0", credit: "Global Disaster Alert and Coordination System, GDACS (European Union / UN OCHA)", url: "https://www.gdacs.org/" },
   migrants: { fn: migrants, license: "CC BY 4.0", credit: "IOM's Missing Migrants Project (SDG 10.7.3), processed by Our World in Data; daily ration computed by IN/UTERO", url: "https://missingmigrants.iom.int/" },
   wbl: { fn: wbl, license: "CC BY 4.0", credit: "World Bank, Women, Business and the Law (SG.LAW.INDX), processed by Our World in Data; reforms, setbacks and daily ration computed by IN/UTERO", url: "https://wbl.worldbank.org/" },
+  ema: { fn: ema, license: "Reuse allowed with source acknowledged (EMA legal notice)", credit: "European Medicines Agency (EMA), medicines data; first authorisations of a substance selected by IN/UTERO", url: "https://www.ema.europa.eu/en/medicines/download-medicine-data" },
   network: { fn: network, license: "CC BY-NC 4.0", credit: "Cloudflare Radar (internet outages and DDoS attack data)", url: "https://radar.cloudflare.com/" }
 };
 
@@ -377,10 +409,11 @@ if (mH) entry.heat = { mean: mH.meanAnomaly, hot: mH.hotShare, ev: ev("heat").ma
 if (okM("disasters")) entry.dis = ev("disasters").map((e) => [e.eventId, e.value, (e.unit || "").split(" ")[0]]);
 const mN = okM("network");
 if (mN) entry.net = { gov: mN.governmentDirected || 0, ev: ev("network").map((e) => [e.eventId, e.value]) };
+if (okM("ema")) entry.med = ev("ema").map((e) => [e.eventId, e.date, e.value, (e.unit || "").split(" — ")[1] || ""]);
 entry.dose = dose.map((d) => [d.source, d.organ, d.flow, d.year, d.total, d.perDay]);
 // se una fonte fallisce nel secondo giro del giorno, resta il fatto buono del primo
 const dayKey = new Date(today).toISOString().slice(0, 10), before = ledger.days[dayKey] || {};
-for (const [f, src] of [["co2", "co2"], ["heat", "heat"], ["dis", "disasters"], ["net", "network"]]) {
+for (const [f, src] of [["co2", "co2"], ["heat", "heat"], ["dis", "disasters"], ["net", "network"], ["med", "ema"]]) {
   if (!(f in entry) && f in before) { entry[f] = before[f]; entry.stale = entry.stale.filter((k) => k !== src); }
 }
 ledger.days[dayKey] = entry;

@@ -17,7 +17,7 @@ I dati sono reali e verificabili; la forma del danno è una traduzione artistica
 ## File
 - `scripts/feed.mjs` — job giornaliero. Registro `SOURCES`: ogni fonte fallisce da sola e può dare `metrics`, `points`, `events`, `dose`. `getJSON`/`getText`/`cfGet` riprovano e aspettano 65 s su un 429; `cfGet` toglie il token dai messaggi d'errore.
 - `inutero-data.json` — uscita del giorno: `generated`, `gestation`, `sources` (ok, stale, lastOk, license, credit, url, metrics, points, error), `events`, `dose` (source, organ, flow, year, total, perDay, unit).
-- `data/ledger.json` — registro storico: una voce per data di run (UTC), solo fatti compatti (stale, co2, heat, dis, net, dose), circa 400 byte al giorno, nessun dato personale. Un secondo run nello stesso giorno aggiorna la voce, ma se una fonte fallisce resta il fatto buono del primo. Le siccità GDACS si cercano su 7 giorni, gli altri disastri su 2. La traduzione in danno e grazia la fa il front (traduzione versionata, costante `TV`), così si affina senza riscrivere la storia.
+- `data/ledger.json` — registro storico: una voce per data di run (UTC), solo fatti compatti (stale, co2, heat, dis, net, med, dose), circa 400 byte al giorno, nessun dato personale. Un secondo run nello stesso giorno aggiorna la voce, ma se una fonte fallisce resta il fatto buono del primo. Le siccità GDACS si cercano su 7 giorni, gli altri disastri su 2. La traduzione in danno e grazia la fa il front (traduzione versionata, costante `TV`), così si affina senza riscrivere la storia.
 - `data/baseline-heat.json` — medie 1991–2020 delle 22 città sentinella.
 - `scripts/check-secrets.mjs` — anti-chiavi (stampa solo file e riga, mai la chiave).
 - `.github/workflows/daily-feed.yml` — cron `17 3 * * *` + `workflow_dispatch`; fa `git add inutero-data.json data/`, controlla le chiavi, commit "feed AAAA-MM-GG" solo se c'è una differenza.
@@ -28,7 +28,7 @@ Il cron di GitHub arriva con 14–16 ore di ritardo. Dal 15 dic 2026 un Worker C
 - Secret del Worker: `GH_TOKEN`, chiave GitHub a grana fine `inutero-trigger`, solo questo repository, solo Actions read/write. **Scade il 15 dic 2027**: rinnovarla entro inizio dicembre 2027 (nuova chiave, poi `wrangler secret put` con Read-Host).
 - Il cron di GitHub resta come riserva: se il Worker salta una notte, il giro tardivo fa comunque il feed; se no, aggiorna la stessa voce del giorno.
 
-## Fonti attive (6) → organi
+## Fonti attive (7) → organi
 | Chiave | Fonte | Organo | Flusso | Licenza |
 |---|---|---|---|---|
 | co2 | NOAA GML · Scripps, Mauna Loa | Respiro | danno; record = evento | CC0 1.0 |
@@ -36,6 +36,7 @@ Il cron di GitHub arriva con 14–16 ore di ritardo. Dal 15 dic 2026 un Worker C
 | disasters | GDACS, allerte arancioni e rosse | Pelle | danno, eventi con eventId | CC BY 4.0, © UE |
 | migrants | IOM Missing Migrants via OWID | Sangue | dose annuale (2025: 7.911, 21,67/giorno), niente eventi né nomi | CC BY 4.0, "data modified" |
 | network | Cloudflare Radar (outage 7 gg, quota DDoS) | Nervi | danno | CC BY-NC 4.0 |
+| ema | EMA, medicinali autorizzati nell'UE | Organo della malattia curata | grazia, eventi con numero EMA | riuso libero citando EMA (no logo) |
 | wbl | World Bank WBL via OWID | Ampolla (vetro) | dose: riforme = grazia, peggioramenti = crepe | CC BY 4.0 |
 
 ## Regole
@@ -44,6 +45,7 @@ Il cron di GitHub arriva con 14–16 ore di ritardo. Dal 15 dic 2026 un Worker C
 - **Fonti ferme**: il job tiene l'ultimo valore e lo segna `stale` (anche per le dosi).
 - **Licenze**: ogni voce porta la licenza della sua fonte. Opera non commerciale; finché ci sono fonti NC, niente stampe o edizioni in vendita.
 - **Grazia**: ha un peso reale e suo, non tarato per compensare. Lo squilibrio resta perché è vero. La grazia agisce dentro l'organo che il male colpisce; il sistema immunitario è solo grazia.
+- **Grazia, fonte ema**: conta solo una sostanza che entra nel registro EMA per la prima volta (niente generici, biosimilari, nuove marche), con stato Authorised. Registro: `med: [[id, data, nome, aree MeSH]]`, finestra di 45 giorni, il front usa ogni id una volta e ignora le date prima del giorno 0. L'abbinamento area → organo sta nel front (`HEAL`, `healed`); una cura senza organo chiaro non agisce. Peso 0,08, come un'allerta arancione, diviso tra gli organi. Stessa legge del danno, allo specchio: aspetta l'organo, poi la ferita. La cicatrice resta. Scartata ClinicalTrials.gov (copyright fuori dagli USA).
 - **Scelta A (donne)**: i dati sulle donne agiscono sul vetro, non sul feto. Le donne non sono il danno: la fragilità del vetro è costruita, legge dopo legge.
 - **Glitch**: nel soggetto è un evento guidato dai dati; nell'interfaccia è uno stile fisso, che non reagisce ai dati e non copre mai il feto.
 - **Privacy**: prima del design. Nessun dato personale nel registro; i visitatori parlano solo con il sito (proxy Netlify `/inutero-data/*` → raw.githubusercontent).
